@@ -1,0 +1,584 @@
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/ebf4bfb9-f0f3-11f0-abbe-32189c01000f"]
+[Date "2026.01.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r4b1r/3Q1ppp/P3pk2/2q5/4n3/8/PP2BPPP/2RR2K1 b - - 5 20"]
+[SetUp "1"]
+[Orientation "black"]
+
+20... Qxf2+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/547f37c6-3dbe-11f1-936c-2e0a7901000f"]
+[Date "2026.04.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/pp3ppp/2nb1n2/3N2B1/3P2b1/5N2/PP2BPPP/R2QK2R b KQ - 2 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Qa5+ 12. Nc3 Bxf3 13. Bxf6 Bxe2 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/9b92a977-45c5-11f1-b2e7-b3316601000f"]
+[Date "2026.05.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/1pp2pb1/5npp/p3N3/1n1P3B/3B3P/PP3PP1/RN1Q1RK1 b - - 0 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Qxd4 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/02a76b4b-5221-11f0-91b1-f23cba01000f"]
+[Date "2025.06.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 31, rapid"]
+[Result "*"]
+[FEN "4r3/ppk1q2p/2p5/6p1/8/1B6/PP2QnPP/R3K2R w - - 4 32"]
+[SetUp "1"]
+[Orientation "white"]
+
+32. Qxe7+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/2ce98a20-4556-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "1k1r2r1/pp3p1p/4bp2/2R1p3/4P3/7q/PP2BPPP/3Q1RK1 w - - 3 20"]
+[SetUp "1"]
+[Orientation "white"]
+
+20. Qxd8+ Rxd8 21. gxh3 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/4f6146df-bcaa-11ec-b2c1-78ac4409ff3c"]
+[Date "2022.04.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppp3pp/3p4/2bB4/3p4/5P2/PPPN1P1P/R1BQ1RK1 b kq - 0 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Qg5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/c3fb95ad-c0d0-11ef-8893-df8f3801000f"]
+[Date "2024.12.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "8/3R4/4Bp1k/1p6/1P6/K7/3q4/6R1 b - - 4 40"]
+[SetUp "1"]
+[Orientation "black"]
+
+40... Qe3+ 41. Bb3 Qxg1 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0daea837-7372-11ee-af41-70686e01000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/p1p3pp/bp6/8/3PP3/P1Nn1NP1/1P5P/R2Q1RK1 w kq - 1 16"]
+[SetUp "1"]
+[Orientation "white"]
+
+16. Qa4+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/97fafa53-b121-11f0-9d16-2ccca301000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, bullet"]
+[Result "*"]
+[FEN "rnb2rk1/ppN2ppp/q6n/4p3/4P3/3P4/PKPBQPPP/3R1B1R b - - 0 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Qb6+ 12. Ka1 Qxc7 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/e0016363-cfaa-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 3, blitz"]
+[Result "*"]
+[FEN "rnb1kbnr/pppp1ppp/8/4p3/2B1P2q/6P1/PPPP1P1P/RNBQK1NR b KQkq - 0 3"]
+[SetUp "1"]
+[Orientation "black"]
+
+3... Qxe4+ 4. Qe2 Qxh1 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/224a323d-02d9-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, blitz"]
+[Result "*"]
+[FEN "r1bqkb1r/pp1n1p1p/3p2p1/1B1np1N1/6Q1/8/PPP2PPP/RNB1K2R b KQkq - 1 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Qa5+ 10. Nc3 Nxc3 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/b4e9c090-3e27-11f0-970e-64b9ed01000f"]
+[Date "2025.05.31"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "3qkb1r/pp1n1ppp/8/1B1ppQ2/3PnB2/4P3/PPP2PPP/R3K1NR b KQ - 1 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Qa5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/971f7023-0b59-11f0-8e42-12f6fc01000f"]
+[Date "2025.03.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "6k1/2p3p1/3p3p/p2Pp3/3n2QB/3R2P1/PPP2q1P/1K5R b - - 0 24"]
+[SetUp "1"]
+[Orientation "black"]
+
+24... Qxc2+ 25. Ka1 Qxd3 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/a9becec4-bdbf-11ec-b2c1-78ac4409ff3c"]
+[Date "2022.04.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 2, rapid"]
+[Result "*"]
+[FEN "rnbqkbnr/pppp1p1p/6p1/4p2Q/4P3/8/PPPP1PPP/RNB1KBNR w KQkq - 0 3"]
+[SetUp "1"]
+[Orientation "white"]
+
+3. Qxe5+ Qe7 4. Qxh8 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/2676f382-a58f-11ee-a234-68684601000f"]
+[Date "2023.12.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r3k1nr/ppp2p2/3p2pp/3Pp1b1/2PqP1B1/7Q/PPK3PP/RNB2R2 b kq - 1 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Qxc4+ 15. Nc3 Qxf1 16. Bxg5 Qxa1 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0b899a0e-b1f0-11f0-b305-a0369feff220"]
+[Date "2025.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, blitz"]
+[Result "*"]
+[FEN "5b1r/3nk1pp/Q2p1p2/3np3/8/B2PP1P1/4Nq2/1K1R2N1 w - - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Qxd6+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/6291c82f-83ac-11f0-bee5-a0369feff220"]
+[Date "2025.08.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/pp2pppp/8/q1pPN3/2p5/2P1B3/P3PPPP/R2QKB1R b KQkq - 2 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Qxc3+ 9. Bd2 Qxe5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0e08de95-3477-11f0-bcb8-dd37dd01000f"]
+[Date "2025.05.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/pp3ppp/2nppn2/1B1p4/3P1B2/4P3/PPP2PPP/R2QK1NR b KQkq - 1 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Qa5+ 8. c3 Qxb5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/3764b8be-8afa-11f0-a1ee-ccbbed01000f"]
+[Date "2025.09.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rn1qkbnr/p3pppp/3p4/2p2b2/8/N1P1B3/PP2PPPP/R2QKBNR w KQkq - 1 6"]
+[SetUp "1"]
+[Orientation "white"]
+
+6. Qd5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/014291d9-afb0-11f0-908b-a37f0d01000f"]
+[Date "2025.10.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "2kr1b1r/ppp3pp/3q4/1b1Pp3/8/2P2Q1N/PPn2PPP/R1B1R1K1 w - - 1 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. Qf5+ Rd7 15. Qxc2 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/170fd29f-a32e-11ee-8814-b0016101000f"]
+[Date "2023.12.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r1bq1kr1/pp4p1/2p1pp1p/3p3Q/B2Pn3/4P3/PPP2PPP/RN2K2R b KQ - 1 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Qa5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/dd098f27-6676-11ef-8e12-af23ec01000f"]
+[Date "2024.08.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "rn1q1k1r/5ppp/1p3n2/pN1p2Q1/1b6/5P1N/PPPB2PP/R3K2R b KQ - 3 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Qe8+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/02a76b4b-5221-11f0-91b1-f23cba01000f"]
+[Date "2025.06.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "rn1q4/ppk3pp/2p5/3pr2Q/5b2/1B2p3/PPP3PP/RN2K2R w KQ - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Qf7+ Nd7 22. Qxf4 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/5420d192-4709-11f0-8cb1-1d689101000f"]
+[Date "2025.06.11"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/1pp1n1p1/2n1p3/pB2B1Np/2PPq3/8/P1P3PP/R2Q1RK1 b kq - 2 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Qe3+ 15. Rf2 Qxg5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/55ea491d-6838-11f0-9493-59c71301000f"]
+[Date "2025.07.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnb1k2r/ppq2ppp/2p1p2n/3pP3/3P2Q1/1PP5/P4PPP/RN2KBNR w KQkq - 3 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Qxg7 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0e08de95-3477-11f0-bcb8-dd37dd01000f"]
+[Date "2025.05.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r2qk2r/pp1b1ppp/2nppn2/1B1p4/3P1B2/4PN2/PPP2PPP/R2QK2R b KQkq - 3 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Qa5+ 9. Nd2 Qxb5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/bd0ec51a-13dc-11f0-8731-6cfe544c0428"]
+[Date "2025.04.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnbk1b1r/pp1pp2p/1q3p1n/2p4Q/2B1PB2/2NP4/PPP2PPP/R3K1NR b KQ - 5 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Qxb2 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/f720213e-6609-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n1p2n/1BbpP3/5PQ1/8/PPPP2PP/RNB1K1NR w KQkq - 5 6"]
+[SetUp "1"]
+[Orientation "white"]
+
+6. Qxg7 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/9f6b4d80-c6f2-11f0-9508-a0369feff220"]
+[Date "2025.11.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "r1b2r1k/p1p3p1/1p4Qp/8/5P2/2PBq3/PP3NnP/R2K3R b - - 5 25"]
+[SetUp "1"]
+[Orientation "black"]
+
+25... Qf3+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/971dc349-e668-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/pp1n1ppp/7n/q1bPp3/8/6Q1/PPPP1PPP/RNB1K1NR w KQkq - 3 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Qxg7 Rg8 11. Qxh6 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/9c887222-467c-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/ppp1pppp/3p1n2/3P4/1nP2B2/8/PP2PPPP/RN1QKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Orientation "white"]
+
+5. Qa4+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/be77ce1e-eb9d-11ef-88a8-45c1d801000f"]
+[Date "2025.02.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 2, rapid"]
+[Result "*"]
+[FEN "rnbqk1nr/pppp1ppp/8/2b1p2Q/4P3/8/PPPP1PPP/RNB1KBNR w KQkq - 2 3"]
+[SetUp "1"]
+[Orientation "white"]
+
+3. Qxe5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/67d25bd7-6c2e-11f0-9740-f690a301000f"]
+[Date "2025.07.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "rn2k2r/pbpp1ppp/1p2p2n/6q1/3PP3/2BB3N/PPP1QPPP/R3K2R b KQkq - 4 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Qxg2 9. Rg1 Qxh3 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/77174ffc-b089-11f0-98f0-1f5aca01000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r2q1b1r/p6p/1pbk4/2np1Q2/8/2P5/PP3PPP/RN2R1K1 w - - 0 20"]
+[SetUp "1"]
+[Orientation "white"]
+
+20. Qe5+ Kd7 21. Qxh8 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/d265ca6f-0392-11f0-a4ff-62b8cc01000f"]
+[Date "2025.03.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, blitz"]
+[Result "*"]
+[FEN "2r1kb1r/pQ5p/3pqnp1/4p3/8/7N/PPPPnPPP/RNB2R1K w k - 3 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. Qb5+ Qd7 15. Qxe2 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0add913a-d9ea-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.22"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pp1n1ppp/1qp1pn2/3p4/N2PPB2/3B4/PPP2PPP/R2QK1NR b KQkq - 3 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Qa5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/cc8c05ca-80ad-11ee-927c-81933601000f"]
+[Date "2023.11.11"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pp2pppp/n2p4/q1pP4/2P5/2P2N2/P3QPPP/R1B1KB1R b KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Qxc3+ 9. Qd2 Qxa1 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/49d2b242-e4d3-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r3k1nr/ppp2ppp/5q2/3P4/1bB2B2/3P2Pb/PP3P1P/RN1Q1RK1 w kq - 2 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Qa4+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/49d2b242-e4d3-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r3k1nr/ppB2ppp/5q2/3P4/1bB5/3P2P1/PP3P1P/RN1Q1bK1 w kq - 0 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Qa4+ Kf8 14. Qxb4+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/c4cf4bac-d365-11ec-b6c6-78ac4409ff3c"]
+[Date "2022.05.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/3p4/2nPp3/2B5/5P2/PPP1N1PP/RNBQK2R b KQkq - 2 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Qh4+ 7. Ng3 Qxc4 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/0f7f6979-441a-11ed-99dd-78ac4409ff3c"]
+[Date "2022.10.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bqk1nr/1p3ppp/p1n5/1B1pP1B1/8/5N2/PPP3PP/RN1QK2R b KQkq - 1 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Qa5+ 10. Nc3 axb5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/43ce7f24-5099-11f0-bc60-22941001000f"]
+[Date "2025.06.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "2r1k1nr/pQpbBp1p/3p4/3N4/2PbP1q1/3P3N/PP2BPPP/R3K2R b KQ - 4 15"]
+[SetUp "1"]
+[Orientation "black"]
+
+15... Qxg2 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/1fb5c065-7340-11ee-8514-9aa31901000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/ppp3pp/8/b2pp1q1/8/2PBP1B1/PP3PPP/RN1QK2R w KQkq - 0 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Qa4+ c6 12. Qxa5 *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/9de18fe2-31f1-11f0-b23a-3d3a1d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/pp1p1ppp/8/4n3/Q7/2P1b2N/PP4PP/R3KB1R w KQkq - 0 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. Qe4 Qb6 15. Qxe5+ *
+
+[Event "Fork (queen)"]
+[Site "https://www.chess.com/game/live/02f0e3e6-e62e-11ef-92f0-c442db01000f"]
+[Date "2025.02.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "8/3q1p2/5nkp/4Q3/6P1/8/1P1p1P2/3R2K1 b - - 0 33"]
+[SetUp "1"]
+[Orientation "black"]
+
+33... Qxg4+ 34. Qg3 Qxg3+ 35. fxg3 Ne4 *

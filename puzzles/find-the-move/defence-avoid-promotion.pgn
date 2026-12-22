@@ -1,0 +1,64 @@
+[Event "Defence - avoid Promotion"]
+[Site "https://www.chess.com/game/live/acab2fec-6977-11f0-9493-59c71301000f"]
+[Date "2025.07.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "r5k1/4R3/5R2/3p2P1/8/p4P2/8/1rBK4 w - - 4 33"]
+[SetUp "1"]
+[Orientation "white"]
+
+33. Rg6+ *
+
+[Event "Defence - avoid Promotion"]
+[Site "https://www.chess.com/game/live/87a69764-9d24-11ef-86a0-4cb4d801000f"]
+[Date "2024.11.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "1r6/p5k1/5bp1/2p1Q3/2P5/6P1/qp5P/3R2K1 w - - 3 33"]
+[SetUp "1"]
+[Orientation "white"]
+
+33. Qc7+ Kh6 34. Qf4+ Kh7 35. Rd7+ *
+
+[Event "Defence - avoid Promotion"]
+[Site "https://www.chess.com/game/live/304ae92b-4d3e-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "8/2R4p/8/8/Pp1k2P1/4p3/3n4/7K w - - 0 33"]
+[SetUp "1"]
+[Orientation "white"]
+
+33. Kg2 b3 34. Rb7 *
+
+[Event "Defence - avoid Promotion"]
+[Site "https://www.chess.com/game/live/50d44adc-579c-11f0-a413-6cfe544c0428"]
+[Date "2025.07.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 55, rapid"]
+[Result "*"]
+[FEN "8/5k2/3K4/8/1P6/8/3pnn2/R7 w - - 5 55"]
+[SetUp "1"]
+[Orientation "white"]
+
+55. Rf1 *
+
+[Event "Defence - avoid Promotion"]
+[Site "https://www.chess.com/game/live/deeb214f-ae9b-11ef-8beb-dc8c7a01000f"]
+[Date "2024.11.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "8/p7/8/4k3/1b5P/4nB2/PP3p2/1KR5 w - - 2 37"]
+[SetUp "1"]
+[Orientation "white"]
+
+37. Be2 *

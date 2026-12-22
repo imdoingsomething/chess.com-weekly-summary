@@ -1,0 +1,272 @@
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/382b64fb-faf7-11f1-bdaf-8dede301000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "2QR1bk1/5r1p/p5pq/1pp5/5r2/2B5/PP4PP/R5K1 w - - 0 28"]
+[SetUp "1"]
+[Orientation "white"]
+
+28. Bd2 Qh4 29. Bxf4 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/ce09c888-fc8a-11f1-901b-3441de01000f"]
+[Date "2026.12.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, bullet"]
+[Result "*"]
+[FEN "r4rk1/p3Qppp/8/8/6P1/1PP4P/1P3PB1/qNB1K2R b K - 0 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Rae8 17. Qxe8 Rxe8+ 18. Kd2 Qxb1 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/6f2b7c1b-0df7-11f1-9015-a4964e01000f"]
+[Date "2026.02.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "1q3k2/R1p4p/2B1p1p1/8/5P2/1P1bP1P1/7P/6K1 w - - 1 28"]
+[SetUp "1"]
+[Orientation "white"]
+
+28. Ra8 Qxa8 29. Bxa8 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/0815256c-ecd8-11f0-b585-90f89701000f"]
+[Date "2026.01.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "r3k2r/3nb2p/p1n3p1/qp4B1/1N2P1Q1/Pp6/1P3PPP/R3K2R w KQkq - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Qe6 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/382b64fb-faf7-11f1-bdaf-8dede301000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/1ppb1ppp/p1n1pn2/1B2P3/3P4/2N5/PP3PPP/R1BQK1NR w KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Bxc6 Bxc6 9. exf6 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/ee0261eb-a6f0-11ef-bd41-e069bd01000f"]
+[Date "2024.11.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, bullet"]
+[Result "*"]
+[FEN "rn2kb1r/p1p1pppp/2q2n2/5bN1/1p1PpB2/2N5/PPPQ1PPP/R3KB1R w KQkq - 0 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Bb5 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/b999246d-b087-11f0-908b-a37f0d01000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "rn1q1rk1/pb2bppp/1p2p3/1B1pP3/3Q1B2/2N2N1P/PPP3P1/R4RK1 b - - 0 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Bc5 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/175a19d6-d995-11ef-a88f-df12d701000f"]
+[Date "2025.01.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r4bnr/ppp1kppp/5q2/3Q4/3P1B2/2P1P3/PP1K1PPP/n5NR w - - 1 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Bg5 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/1c4c6b83-1b27-11f0-8731-6cfe544c0428"]
+[Date "2025.04.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r3kb1r/pp3ppp/6n1/3pP3/2p1NqP1/2P2P2/PP2Q2P/R1B1KR2 b Qkq - 2 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Qxe5 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/267b34d5-5626-11f0-9740-f690a301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "3qb2k/5Qp1/3p1n1p/P7/8/8/5PPP/4R1K1 w - - 5 33"]
+[SetUp "1"]
+[Orientation "white"]
+
+33. Qf8+ Kh7 34. Re7 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/f05b590d-7b12-11ee-a222-307c3701000f"]
+[Date "2023.11.04"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r1b2k1r/2p3qp/4p3/pp1pN1BQ/3n1P2/1B6/P1P2KPP/b6R w - - 0 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Bh6 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/ca3a577e-45bd-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n5/1B1pp3/1b2n3/1P1PPQ2/PBP2PPP/RN1K2NR b kq - 2 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Bg4 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/6e8debb0-b524-11f0-b305-a0369feff220"]
+[Date "2025.10.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 35, rapid"]
+[Result "*"]
+[FEN "3k2r1/1p4PR/8/1pp5/6P1/3K4/8/8 w - - 1 35"]
+[SetUp "1"]
+[Orientation "white"]
+
+35. Rh8 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/4df7f2ef-c995-11ef-87a2-9d6bf601000f"]
+[Date "2025.01.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/p1p1pp1p/5np1/1p4N1/2Qn2b1/2N1BP2/PP2K2P/3R1B1R w kq - 1 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Qxd4 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/f57d3772-8e3c-11ee-a907-a4603301000f"]
+[Date "2023.11.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "3rk2r/3q2pp/8/1Q1pnn2/8/B1P5/P1P2PPP/R4RK1 w k - 2 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Qe2 Kf7 22. Qxe5 Rhe8 23. Qf4 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/6aca2e0c-7ce3-11ef-94d8-e2a0fe01000f"]
+[Date "2024.09.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r3r1k1/pp3ppp/2n2qb1/2nN4/1P4P1/P4N1P/2P1BP2/R2QK2R b KQ - 4 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Qxf3 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/1ced99e1-d758-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, blitz"]
+[Result "*"]
+[FEN "r1b1kbr1/2pq1p2/p1n1pn1p/1p2p1p1/Q2P4/2PBBNP1/PP1N1P1P/R3K2R w KQq - 0 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Bxb5 axb5 13. Qxa8 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/f85543c6-83b2-11f0-bee5-a0369feff220"]
+[Date "2025.08.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "5r1k/p1Q1Np1p/2p2qp1/1p2p3/4pP2/4P3/bPP3PP/2KR4 w - - 0 23"]
+[SetUp "1"]
+[Orientation "white"]
+
+23. Rd8 Kg7 24. Rxf8 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/16f45dd8-605a-11ed-843a-78ac4409ff3c"]
+[Date "2022.11.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "4B3/1p5R/p3n1p1/8/3b2k1/1P6/6K1/8 w - - 0 37"]
+[SetUp "1"]
+[Orientation "white"]
+
+37. Bd7 Kf5 38. Re7 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/280f9907-154d-11ee-bfc2-6cfe544c0428"]
+[Date "2023.06.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "3r1rk1/pp5p/2n1q1p1/1N1R1pQ1/1b2p3/4B3/PPP2PPP/2KR4 w - - 8 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Rxd8 *
+
+[Event "Pin"]
+[Site "https://www.chess.com/game/live/d909a67d-231c-11f0-8d28-6cfe544c0428"]
+[Date "2025.04.27"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r2qk1nr/pQ1bbppp/8/3B4/3p4/5N2/PPn2PPP/RNB2RK1 w kq - 0 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Qxa8 Qxa8 13. Bxa8 *

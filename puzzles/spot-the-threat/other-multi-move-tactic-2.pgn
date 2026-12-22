@@ -1,0 +1,831 @@
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/eab562b3-45bb-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "2kr3r/p2q2pp/2p2p2/1p1p1P2/5b2/1N3P2/PPQ4P/R3R2K w - - 1 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Nc5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/29550b83-c3de-11ef-8893-df8f3801000f"]
+[Date "2024.12.26"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/8/1B2p3/4nB2/2P1P3/PP3PPP/RN1QK1NR b KQkq - 1 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... c6 7. Qxd8+ Kxd8 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/e611c256-0731-11ef-a262-7a436f01000f"]
+[Date "2024.04.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pp1p1ppp/2p1p2n/4N3/1nB1PP2/P1NP2Pq/1PP4P/R1BQK2R b KQkq - 0 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Qg2 10. axb4 Qxh1+ *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/4358d070-7671-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/ppp2ppp/2np1n2/4p1B1/4P1b1/3P2Q1/PPP2PPP/RN2KBNR w KQkq - 4 6"]
+[SetUp "1"]
+[Orientation "white"]
+
+6. Bxf6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/f976099d-2635-11f0-8d28-6cfe544c0428"]
+[Date "2025.05.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/p3n1pp/1p1Q1N2/nB6/2p1b3/2P1B3/PP3PPP/RN2K2R b KQ - 0 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Rxf6 14. Qxd8+ Rxd8 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/b46d85f9-376e-11ed-a272-78ac4409ff3c"]
+[Date "2022.09.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1kbnr/p2p1ppp/2p2q2/1p2p1B1/2B1P3/3P1Q2/PPP2PPP/RN2K1NR b KQkq - 1 5"]
+[SetUp "1"]
+[Orientation "black"]
+
+5... Qxf3 6. Nxf3 bxc4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/46405614-d766-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "5rk1/1bpr1ppp/1b3P2/np4B1/2P1P3/1B6/1P1N2PP/R3K1NR b KQ - 0 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Rxd2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/d8e88dbf-0056-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "8/2k3p1/p7/1r4n1/2N1K1P1/P2PB3/5P2/8 w - - 2 34"]
+[SetUp "1"]
+[Orientation "white"]
+
+34. Bxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/8cb4d774-0c64-11f0-8715-d527fc01000f"]
+[Date "2025.03.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnbqkbnr/1ppp3p/p4pp1/4p3/2B1P1Q1/8/PPPP1PPP/RNB1K1NR b KQkq - 1 5"]
+[SetUp "1"]
+[Orientation "black"]
+
+5... d5 6. Qe2 dxc4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1b449988-bac8-11ee-99b6-7dde1001000f"]
+[Date "2024.01.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "4k2r/1p2pp1p/p1n2n1R/3p1q2/B2P1PP1/8/PPP5/R2QK3 b Q - 0 18"]
+[SetUp "1"]
+[Orientation "black"]
+
+18... Qxf4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/d6b295d9-c50d-11f0-b8ce-60501601000f"]
+[Date "2025.11.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/ppppbppp/2n5/4P1B1/2BP2n1/2PQ1N2/PP4PP/RN2K2R b KQ - 2 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Bxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/75bb1f6e-03a5-11f0-91bd-590fac01000f"]
+[Date "2025.03.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, bullet"]
+[Result "*"]
+[FEN "r2qk1nr/ppp2ppp/4p3/2bp1b2/7N/2P1P3/PP2QPPP/RNB2RK1 w kq - 1 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Nxf5 exf5 10. Qb5+ Qd7 11. Qxc5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/929593aa-7ccd-11ee-8136-66696801000f"]
+[Date "2023.11.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r2qk2r/p2bb1N1/2Q2n1p/1p3P2/8/2P5/PP3PPP/RNB2RK1 b - - 0 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Kf7 17. Qf3 Kxg7 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/4fd0d3c2-f4ad-11ef-abc9-3d368401000f"]
+[Date "2025.02.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "1r2kb1r/p1p2Rpp/2B2q2/4N3/5Pn1/4P3/PPN2P1P/4K2R b K - 8 19"]
+[SetUp "1"]
+[Orientation "black"]
+
+19... Qxc6 20. Nxc6 Rxb2 21. Rxc7 Rb1+ 22. Ke2 Rxh1 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/cc9ebd91-8023-11ee-8d49-ac8ae201000f"]
+[Date "2023.11.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/pppp1ppp/8/2b1p3/2BnP1n1/2NPBN2/PPP2PPP/R2QK2R w KQkq - 3 7"]
+[SetUp "1"]
+[Orientation "white"]
+
+7. Nxd4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1799a88e-d618-11ef-a8a0-63dea601000f"]
+[Date "2025.01.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "rn2kbnr/3b1ppp/pp1ppq2/1Bp5/Q2P1B2/2P1P3/PP1N1PPP/R3K1NR b KQkq - 1 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Bxb5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/82160681-773c-11f0-8fff-9244c801000f"]
+[Date "2025.08.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/pp2pppp/1q3n2/2p1N3/6b1/2PP4/PP2QPPP/RNB1K2R w KQkq - 3 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Nxg4 Nxg4 11. Qxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/057a2b5a-d0a0-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, blitz"]
+[Result "*"]
+[FEN "2rqr2k/3b1Qbp/p5p1/1p2PBN1/1n3B2/8/PP3PPP/R3R1K1 b - - 2 20"]
+[SetUp "1"]
+[Orientation "black"]
+
+20... Bxf5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/7ee8767a-04da-11ef-acbe-55915801000f"]
+[Date "2024.04.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/ppp2ppp/3p4/4n1B1/2B1P1b1/3P1N2/PPP3PP/RN1QK2R b KQkq - 1 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Bxf3 8. Bxd8 Bxd1 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1f3bb16a-0c5e-11f0-bf7e-c63a6301000f"]
+[Date "2025.03.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/ppp1pppp/2n3b1/3pP1N1/3P4/5Q2/PPP2PPP/RNB1KB1R b KQkq - 6 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Nxd4 7. Qc3 Nxc2+ *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/92c24141-123b-11f0-a0dd-ce543c01000f"]
+[Date "2025.04.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "8/p1p5/7p/PpkP4/2n5/P1R5/2P1r1p1/2K3R1 b - - 2 37"]
+[SetUp "1"]
+[Orientation "black"]
+
+37... Rf2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/0d2e9859-dc4e-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/pppp1ppp/8/4p3/2B1P2q/1P3Q2/P1PP1bPP/RNB1K1NR w KQkq - 0 5"]
+[SetUp "1"]
+[Orientation "white"]
+
+5. Qxf2 Qxf2+ 6. Kxf2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1f66f788-e50a-11ef-92f0-c442db01000f"]
+[Date "2025.02.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnbqk1nr/ppp2ppp/3p4/2b1p3/P6P/4P3/1PPP1PP1/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+[Orientation "white"]
+
+4. d4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/80d9d0f5-7c58-11f0-bee5-a0369feff220"]
+[Date "2025.08.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "3r2k1/N4ppp/4p3/1P1P4/6PP/2rn4/P7/R2QK1bB w Q - 1 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Kd2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/523bdc77-4fbe-11ef-8b3e-f9d6f501000f"]
+[Date "2024.08.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1kbnr/ppp1q1pp/4pp2/3p2BQ/3PP3/7N/PPP2PPP/RN2KB1R b KQkq - 1 5"]
+[SetUp "1"]
+[Orientation "black"]
+
+5... g6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/e0730698-c676-11ef-87a2-9d6bf601000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "2kr1b1r/ppp3pp/4qn2/3pNb2/5P2/1QPBP3/PP1N2PP/R3K2R b KQ - 2 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Bxd3 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/0a880ddc-69bc-11ed-9524-78ac4409ff3c"]
+[Date "2022.11.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r4rk1/2pqppbp/ppnpbnp1/8/3PP1P1/2N1B2N/PPP1QP1P/2KR1BR1 b - - 2 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Bxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/dc219fba-b608-11f0-b305-a0369feff220"]
+[Date "2025.10.31"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/pp4pp/2p1p3/q2pN3/3P2P1/7P/PPPnP3/R2QKBR1 w Qkq - 0 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Qxd2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/23744c3e-70ae-11f0-b67e-707a9001000f"]
+[Date "2025.08.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rn1qk2r/pp2bppp/2p2n2/3pp3/6b1/3PP1N1/PPPNBPPP/R1BQK2R w KQkq - 4 7"]
+[SetUp "1"]
+[Orientation "white"]
+
+7. Bxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/31711e22-f14f-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "4k2r/pp2nppp/2q5/P3R3/b7/P1P1PPP1/1K2Q2P/3r1BNR w - - 7 26"]
+[SetUp "1"]
+[Orientation "white"]
+
+26. Qxd1 Bxd1 27. Bb5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/3728ffdc-7740-11ee-bfcf-f611a601000f"]
+[Date "2023.10.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/pp1nppp1/2p1bn2/3p3p/3P1B2/2NBPQ1N/PPP2PPP/2KR3R b kq - 5 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Bg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/0addf4d8-5c51-11f0-9740-f690a301000f"]
+[Date "2025.07.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pp2pppp/2p1qn2/4n3/3PQ3/2N1B3/PPP2PPP/R3KBNR w KQkq - 8 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Qxe5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1ed93a5c-c50b-11f0-b942-8202fd01000f"]
+[Date "2025.11.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppp1bppp/1n2p3/6B1/3PP3/2N2N2/PP3PPP/R2QKB1R b KQkq - 2 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Bxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/151a5a29-57bc-11ed-8568-78ac4409ff3c"]
+[Date "2022.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnbq1rk1/pp2bppp/8/3pN1B1/3Pp1n1/1B6/PPP2PPP/RN1QK2R w KQ - 2 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Bxe7 Qxe7 12. Nxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/72da0d0c-6776-11f0-91b1-f23cba01000f"]
+[Date "2025.07.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/pppb1ppp/8/1B1Pp3/3nP3/2N2N2/PPP3PP/R1BQK2R b KQkq - 2 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Nxb5 9. Nxb5 Bxb5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/e2907eba-7cd6-11ee-834f-fee8c901000f"]
+[Date "2023.11.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "2rqkb1r/p2n1p1p/4p3/1Q4p1/4pNb1/7P/PP3PP1/R1B1KBNR b KQk - 0 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Rb8 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/5613b7a5-d754-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/pppp1ppp/8/4p1N1/3Pn3/8/PPP2PPP/RNBQKB1R b KQkq - 1 4"]
+[SetUp "1"]
+[Orientation "black"]
+
+4... Nxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/de1c399a-af20-11ee-acdb-9344f401000f"]
+[Date "2024.01.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, blitz"]
+[Result "*"]
+[FEN "r1bqkb1r/ppp1pppp/5n2/8/Q3p3/2N2N2/PPP2PPP/R1B1KB1R b KQkq - 1 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Bd7 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/94b08b6d-3773-11f0-830d-ba100d01000f"]
+[Date "2025.05.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/ppp1qppp/2np4/4p3/4P1n1/3PB1PB/PPP1QP1P/RN2K1NR w KQkq - 5 7"]
+[SetUp "1"]
+[Orientation "white"]
+
+7. Bxg4 Bxg4 8. Qxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/1ce24147-02d6-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, blitz"]
+[Result "*"]
+[FEN "r3kb1r/pppqpppp/2n2n2/1B1p4/4PQb1/2N5/PPPP1PPP/R1B1K1NR w KQkq - 6 6"]
+[SetUp "1"]
+[Orientation "white"]
+
+6. exd5 Nxd5 7. Nxd5 Qxd5 8. Bxc6+ Qxc6 9. Qxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/cca0841f-96e6-11ee-9a37-50ec3501000f"]
+[Date "2023.12.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/ppp4p/3p1qp1/1BQ1n3/3p4/1P6/P1P2PPP/RNB1K2R b KQkq - 1 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... c6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/9f6b4d80-c6f2-11f0-9508-a0369feff220"]
+[Date "2025.11.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppppbppp/8/4P1B1/6n1/4PN2/PPP2PPP/RN1QKB1R b KQkq - 0 5"]
+[SetUp "1"]
+[Orientation "black"]
+
+5... Bxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/a184eb16-56b4-11f0-a413-6cfe544c0428"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1b2rk1/ppp2ppp/2n5/1N2N3/1n1Pp2q/P1Q1P3/1PP1B1PP/R3K2R w KQ - 1 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. g3 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/8231e16f-7237-11f0-ae18-a0369feff220"]
+[Date "2025.08.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp1pp2/5n1p/1B1p4/3P2p1/4PQB1/PPP2PPP/RN2K1NR b KQkq - 1 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... c6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/9005cc4c-e4b4-11ef-a732-e5ae4501000f"]
+[Date "2025.02.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppppb1pp/8/4p1B1/3PP1n1/2N2N2/PPP3PP/R2QKB1R b KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Bxg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/782138dd-d763-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp1n1pp/5p2/2bp4/3n4/4QN2/PP2PPPP/RNB1KB1R w KQkq - 2 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Nxd4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/629529ac-d9eb-11f0-9185-10211001000f"]
+[Date "2025.12.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r1br2k1/p4ppp/q1nQp3/2pnN3/8/8/PPP2PPP/R1B1R1K1 w - - 2 15"]
+[SetUp "1"]
+[Orientation "white"]
+
+15. Qxc6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/e0fb3613-0065-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rn3rk1/ppp2ppp/5n2/4N3/1b1qP1b1/2N5/PPPBBPPP/R2Q1RK1 w - - 1 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Nxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/43ce7f24-5099-11f0-bc60-22941001000f"]
+[Date "2025.06.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "2r2knr/pQpbBp1p/3p4/3N4/2PbP1q1/3P3N/PP3PPP/R3KB1R b KQ - 2 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Nxe7 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/f57d3772-8e3c-11ee-a907-a4603301000f"]
+[Date "2023.11.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 29, rapid"]
+[Result "*"]
+[FEN "2r1k2r/3qB2p/6p1/8/5PnQ/2P1n2P/P1P5/4RRK1 b - - 0 29"]
+[SetUp "1"]
+[Orientation "black"]
+
+29... Qd2 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/28b602d5-0720-11f0-8f43-3b41fa01000f"]
+[Date "2025.03.22"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/pppp1pbp/4pqp1/8/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 4 5"]
+[SetUp "1"]
+[Orientation "white"]
+
+5. Bg5 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/4c2bbf38-32dd-11ed-bd76-78ac4409ff3c"]
+[Date "2022.09.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r4rk1/p5pp/2p1pq2/3p4/3n2P1/P1N2P1P/1PPQ4/2KR2R1 w - - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Qxd4 Qxd4 22. Rxd4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/62713550-333e-11ef-89ce-b69a3c01000f"]
+[Date "2024.06.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/pp3ppp/2p5/4N3/B2Pp1n1/8/PPP2PPP/RNBQK2R w KQkq - 1 7"]
+[SetUp "1"]
+[Orientation "white"]
+
+7. Nxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/782138dd-d763-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqk1nr/ppp3pp/5p2/2bp4/3n4/1Q3N2/PP2PPPP/RNB1KB1R w KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Nxd4 Bxd4 9. Qa4+ c6 10. Qxd4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/70c2674a-a924-11ef-997c-4978a401000f"]
+[Date "2024.11.22"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/pppp1ppp/2n5/6B1/2BpP3/5Q2/P2N1PPP/RNq1K2R w KQkq - 2 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Ke2 Qxc4+ 11. Nxc4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/a3d3f702-548e-11ed-8792-78ac4409ff3c"]
+[Date "2022.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "2kr4/pbpq3p/1p2Q1p1/8/3b1Bn1/N1n5/PP3PPP/2R1R1K1 w - - 2 22"]
+[SetUp "1"]
+[Orientation "white"]
+
+22. Rxc3 Bxc3 23. Qxd7+ *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/4f27fe59-27aa-11f0-a433-742bf401000f"]
+[Date "2025.05.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/5ppp/p1n2b2/1p1Bp3/8/3P1Q2/PPP2PPP/RN2K1NR b KQkq - 0 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Nd4 12. Bxf7+ Kxf7 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/d00de34e-0fdf-11f0-b6bb-7b84ae01000f"]
+[Date "2025.04.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/pppq1ppp/3p4/4p3/2B1n1b1/6QP/PPPP1P2/RNB1K1NR w KQkq - 0 7"]
+[SetUp "1"]
+[Orientation "white"]
+
+7. Qxg4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/dd098f27-6676-11ef-8e12-af23ec01000f"]
+[Date "2024.08.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rn1q1k1r/1p1bbppp/5n2/pB1p4/8/2N1QP1N/PPP3PP/R1B1K2R b KQ - 7 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Bxh3 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/5e4f81f2-0061-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp1b1pp/5n2/6B1/3pN3/6P1/PPP1PPBP/R2QK2R b KQkq - 0 10"]
+[SetUp "1"]
+[Orientation "black"]
+
+10... Nxe4 11. Bxe7 Qxe7 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/3764b8be-8afa-11f0-a1ee-ccbbed01000f"]
+[Date "2025.09.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnbqkbnr/p3pppp/3p4/2p5/8/N3B3/PPP1PPPP/R2QKBNR w KQkq - 0 5"]
+[SetUp "1"]
+[Orientation "white"]
+
+5. Qd5 Nc6 6. Qxc6+ *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/da3642dd-7dd1-11ee-917a-bd269501000f"]
+[Date "2023.11.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnb1k2r/ppq2ppp/2pbPn2/8/3P1B2/2N5/PP1QPPPP/R3KBNR b KQkq - 0 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Bxf4 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/62b9918e-b086-11f0-908b-a37f0d01000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r1b3r1/ppp1k2p/n3qB2/2n1NQ2/2P5/4P3/P4PPP/RN2KB1R b KQ - 3 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Qxf6 *
+
+[Event "Other multi-move tactic"]
+[Site "https://www.chess.com/game/live/5cbe35d2-4f0a-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/2p1pppp/p7/1p1p1b2/3P4/1B2PN2/PPn2PPP/RNBQ1RK1 w kq - 0 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Bxc2 *

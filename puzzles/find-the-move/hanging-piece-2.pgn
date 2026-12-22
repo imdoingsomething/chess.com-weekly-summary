@@ -1,0 +1,831 @@
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/a9e54da4-5ba2-11ed-843a-78ac4409ff3c"]
+[Date "2022.11.03"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "5rk1/1pB3pp/4bp2/1ppp4/7P/N3nPb1/P3P3/R4BKR b - - 0 23"]
+[SetUp "1"]
+[Orientation "black"]
+
+23... Bxc7 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/ca3a577e-45bd-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2nn4/1B1pp3/1b6/1P1PP1Q1/PBP2PPP/RN1K2NR b kq - 4 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Nxb5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/0909af36-7e23-11f0-bee5-a0369feff220"]
+[Date "2025.08.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/4nppp/p3p3/2n1P3/2PN4/Q7/3N1PPP/1R2KB1R b K - 2 23"]
+[SetUp "1"]
+[Orientation "black"]
+
+23... Qxd4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/d2e4f9fc-ffa9-11ec-9220-78ac4409ff3c"]
+[Date "2022.07.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "1rbq4/5kb1/pp2pnp1/7p/5Q2/2N1B3/PPP3PP/R5K1 w - - 2 22"]
+[SetUp "1"]
+[Orientation "white"]
+
+22. Qxb8 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/f6d271d5-fe20-11ef-9793-f95eb901000f"]
+[Date "2025.03.11"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/pppp1ppp/5q2/4N3/2B1n3/5Q2/PPPP1PPP/RNB1K2R b KQkq - 2 5"]
+[SetUp "1"]
+[Orientation "black"]
+
+5... Qxe5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/7e33b232-5c63-11f0-9493-59c71301000f"]
+[Date "2025.07.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "2r2k2/6pp/1P6/pb1p2q1/3n2p1/6P1/PPQ4P/1K2R3 w - - 0 27"]
+[SetUp "1"]
+[Orientation "white"]
+
+27. Qxc8+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/d9c46fed-b143-11f0-a829-974a0401000f"]
+[Date "2025.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 38, rapid"]
+[Result "*"]
+[FEN "6k1/p6p/8/2p5/5B1K/3P4/PPP5/R5r1 b - - 0 38"]
+[SetUp "1"]
+[Orientation "black"]
+
+38... Rxa1 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/2ff75772-e9a4-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "rn1q1b1r/p2p1Q1p/1p1k3n/2p1p1pB/4b3/BPN3P1/P1PP3P/R3K1NR w KQ - 2 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Nxe4+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/49191570-02da-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, blitz"]
+[Result "*"]
+[FEN "rnbq1rk1/pp3pbp/4p1p1/2ppN3/2PP1PQ1/1N2P3/PP3nPP/R1B1KB1R w KQ - 8 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Kxf2 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/bc37a647-e900-11ef-8732-6662bd01000f"]
+[Date "2025.02.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r1b5/ppp2kp1/2n1p3/b5r1/2pP4/4Q3/PP5P/RN4K1 w - - 1 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Qxg5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/f4ceb5c8-cb38-11f0-8195-6181e301000f"]
+[Date "2025.11.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "N4k1r/5p1p/1p4p1/4p1Rn/P2P3N/3K3P/5P2/2b2B2 b - - 1 25"]
+[SetUp "1"]
+[Orientation "black"]
+
+25... Bxg5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/d3a1657a-39bc-11f0-80bc-bcc8c601000f"]
+[Date "2025.05.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2q1knr/ppN2ppp/8/2bpn3/4P3/2Q5/PPP2PPP/R3K1NR w KQ - 0 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Qxc5+ Qe7 14. Qxe7+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/56664cd9-71b8-11ee-af41-70686e01000f"]
+[Date "2023.10.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 31, rapid"]
+[Result "*"]
+[FEN "5r2/1pp1b3/3k1p1p/1p1pn3/3P4/2q3Q1/2B2PPP/3K4 w - - 2 31"]
+[SetUp "1"]
+[Orientation "white"]
+
+31. Qxc3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/2f3414a5-bb2c-11ec-b8e5-78ac4409ff3c"]
+[Date "2022.04.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r5k1/p2nq1pp/2p5/1pb5/5Qb1/2P1B1P1/PP3P1P/R3K2R w KQ - 5 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Qxg4 Bxe3 20. fxe3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/2c7fe516-e63f-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 22, bullet"]
+[Result "*"]
+[FEN "4k1nN/pp1n2pp/8/1BrpP3/5P2/1P2P3/3K2PP/7R b - - 0 22"]
+[SetUp "1"]
+[Orientation "black"]
+
+22... Rxb5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/4ca36586-1acd-11f0-8731-6cfe544c0428"]
+[Date "2025.04.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "1k5r/p1p1N1p1/1p3p2/4p3/2P1PqQp/2P1P2K/P7/5RN1 b - - 0 25"]
+[SetUp "1"]
+[Orientation "black"]
+
+25... Qxf1+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/902e45ff-6121-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "2r2r2/p5pp/4p1k1/3nP1B1/2B5/6K1/PPn2QPP/8 w - - 3 24"]
+[SetUp "1"]
+[Orientation "white"]
+
+24. Qxc2+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/9de18fe2-31f1-11f0-b23a-3d3a1d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "4r1k1/pp4pp/4b3/1R5N/5p2/2P1r3/PPK1B1PP/5R2 b - - 1 27"]
+[SetUp "1"]
+[Orientation "black"]
+
+27... Rxe2+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/53f2c97f-6a55-11f0-86e3-a0369feff220"]
+[Date "2025.07.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r3kbnr/1pp2ppp/p5q1/3Bn3/8/2P1BN2/PP3PPP/R2Q1bK1 w kq - 0 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. Nxe5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/55086542-31f4-11f0-a498-7f4a6d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "r1b2k1r/1p3pp1/2p5/3pPpNp/p7/2PB4/PP1R1nPP/2K1R3 w - - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. Rxf2 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/dc188710-7675-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/ppp2p1p/5bp1/1B1p4/3np3/8/PPP1NPPP/RNBQK2R b KQ - 1 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Nxb5 13. a4 Nd6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/43db8aa5-fe1e-11ef-9793-f95eb901000f"]
+[Date "2025.03.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/1p3p1p/p1np4/3N4/3pn3/2P1P3/PPQ2PPP/R3KB1R w KQkq - 0 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Qxe4+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/f57d3772-8e3c-11ee-a907-a4603301000f"]
+[Date "2023.11.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "2Qrk2r/6pp/2n1qp2/3pPn2/3P4/B1P5/P1P2PPP/R4RK1 w k - 3 18"]
+[SetUp "1"]
+[Orientation "white"]
+
+18. Qxe6+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/26ee29db-304e-11f0-b99b-e55e6801000f"]
+[Date "2025.05.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnb1k2r/ppp2ppp/3p3n/2b3q1/4P3/3N1PP1/PPPP3P/RNBQKBR1 b Qkq - 2 7"]
+[SetUp "1"]
+[Orientation "black"]
+
+7... Bxg1 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/d6ce511a-4277-11ed-99dd-78ac4409ff3c"]
+[Date "2022.10.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp3pp/3p1n2/3Pp3/4N3/5N2/PPP2PPP/R1BQKB1R b KQkq - 0 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Nxe4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/dc188710-7675-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/ppp2p1p/5bpB/1B1p1b2/3np3/8/PPP1NPPP/RN1QK2R b KQ - 3 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Nxb5 14. a4 Nd6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/6d189bd6-8175-11ee-bdca-67274801000f"]
+[Date "2023.11.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/pppp1ppp/8/b5N1/3Pn3/2N5/PP3PPP/R1BQKB1R w KQkq - 0 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Nxe4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/a7b49a0f-27b5-11f0-a351-a646b201000f"]
+[Date "2025.05.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/pppb2pp/5n2/3pn3/4p3/1QP1P1BN/PP3PPP/RN2KB1R w KQkq - 6 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Bxe5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/e7b0c281-4ec8-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnb1kb2/ppp2p2/3p1qp1/3Q3r/2BpnB2/8/PPP3PP/RN2K1NR w KQq - 2 10"]
+[SetUp "1"]
+[Orientation "white"]
+
+10. Qxe4+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/fa724398-c648-11ec-b2d5-78ac4409ff3c"]
+[Date "2022.04.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 17, blitz"]
+[Result "*"]
+[FEN "1r2k1nr/p1p1b1pp/2N3q1/8/4p3/1P2P3/P2B1PPP/R2Q1RK1 b k - 9 17"]
+[SetUp "1"]
+[Orientation "black"]
+
+17... Qxc6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/8759fda0-ee87-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "2kr2nr/pp4pp/2nq1p2/1NbPNbB1/B7/7P/PPP2PP1/R2Q1RK1 b - - 2 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Qxe5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/9e80c2b8-0077-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/ppp1q2p/3p1p1B/1N6/3pP3/3P4/PPP2PPP/R2QKB1R b KQkq - 3 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Nxh6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/381d7bb6-ee85-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "r5k1/ppp2ppp/8/b5N1/P1PpR1P1/1P1Q3P/5PK1/2q5 b - - 4 24"]
+[SetUp "1"]
+[Orientation "black"]
+
+24... Qxg5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/a161491d-c3e4-11ec-b2d5-78ac4409ff3c"]
+[Date "2022.04.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 23, blitz"]
+[Result "*"]
+[FEN "3r4/ppp2kpp/2n1b3/2P1p3/4P2b/BP1B1N2/P3K1PP/7R w - - 1 23"]
+[SetUp "1"]
+[Orientation "white"]
+
+23. Nxh4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/0a72df05-0dd9-11f0-86fc-5f149301000f"]
+[Date "2025.03.31"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r3k2r/pb1n1ppp/3Bp3/1pp5/3P4/1B2n1Pq/PPP1QP1P/4RRK1 w kq - 1 20"]
+[SetUp "1"]
+[Orientation "white"]
+
+20. fxe3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/1da1c42f-7b1e-11ee-a222-307c3701000f"]
+[Date "2023.11.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, bullet"]
+[Result "*"]
+[FEN "rn1qk2r/pbpp1p1p/1p2pp2/2b5/2B5/3P4/PPPN1P1P/RNBQK2R b KQkq - 1 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Bxh1 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/9cf60ef0-6810-11ed-9524-78ac4409ff3c"]
+[Date "2022.11.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n5/3p4/P2P4/BQ6/P3PnPP/R3KBNR w KQkq - 0 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Kxf2 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/42c82333-d538-11ec-b6c6-78ac4409ff3c"]
+[Date "2022.05.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "7r/1N3ppp/1p1P1k2/4p3/5r2/2P2N2/PP3P2/4R1K1 b - - 0 26"]
+[SetUp "1"]
+[Orientation "black"]
+
+26... Rxf3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/9c1f839f-79f3-11f0-bee5-a0369feff220"]
+[Date "2025.08.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/1ppb1ppp/p7/8/B2nP3/8/PP4PP/R1BQK1NR w KQkq - 0 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Qxd4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/2f3414a5-bb2c-11ec-b8e5-78ac4409ff3c"]
+[Date "2022.04.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r7/p2nqkpp/2p5/1pb5/3Q2b1/2P1B1P1/PP3P1P/R3K2R w KQ - 3 18"]
+[SetUp "1"]
+[Orientation "white"]
+
+18. Qxg4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/53ee7d55-d9d3-11ef-8975-b908e201000f"]
+[Date "2025.01.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rn1qk2r/ppp3pp/3b1n1B/3pN3/3P4/2N5/PPP2PPP/R2Q1RK1 b kq - 2 10"]
+[SetUp "1"]
+[Orientation "black"]
+
+10... gxh6 11. Qd2 O-O *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/1f66f788-e50a-11ef-92f0-c442db01000f"]
+[Date "2025.02.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 34, rapid"]
+[Result "*"]
+[FEN "7Q/p7/Pp4k1/3p1p2/1P1P2b1/2P3B1/1K1N4/R2q4 b - - 2 34"]
+[SetUp "1"]
+[Orientation "black"]
+
+34... Qxd2+ 35. Kb3 Bd1+ 36. Rxd1 Qxd1+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/3c364d4d-d74d-11ef-85b7-21e29d01000f"]
+[Date "2025.01.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "1r1qk2r/2p2p2/2n2n2/1B1p3p/3Pp1pP/2P1P1P1/PP2QP2/R3K2R w KQk - 2 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Bxc6+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/5d5977fb-db94-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "1r5r/6bp/6k1/6p1/1n1Q4/8/1PPB1PPP/1K1RR3 b - - 4 27"]
+[SetUp "1"]
+[Orientation "black"]
+
+27... Bxd4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/cb24f89e-9ae5-11ee-a837-6cfe544c0428"]
+[Date "2023.12.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/ppp2ppp/2n5/3Np3/2B1n1b1/6QN/PPPP1PPP/R1B1K2R w KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Qxg4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/5bfd7610-4549-11ed-99dd-78ac4409ff3c"]
+[Date "2022.10.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r3kb1r/p3pppp/1pn5/2pq1bN1/8/3PBQ2/PPP2PPP/2KR1B1R w kq - 2 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Qxd5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/c50f9cce-79aa-11ee-bdf1-b7335501000f"]
+[Date "2023.11.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bq2nr/ppp2kpp/3b4/8/2pn1B2/2N1P3/PP3PPP/R2QKB1R w KQ - 0 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Qxd4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/cf147aa1-a7e1-11ee-9965-fb9d1801000f"]
+[Date "2023.12.31"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "k2rr3/ppQbq1bp/3p1p1n/1N1P2p1/4P3/P3BN1P/1PP2PP1/R3R1K1 b - - 2 18"]
+[SetUp "1"]
+[Orientation "black"]
+
+18... Bxb5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/55086542-31f4-11f0-a498-7f4a6d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r1b2k1r/1p3pp1/2p5/p2pPp1p/8/2PB1N2/PP1R1nPP/2K1R3 w - - 0 20"]
+[SetUp "1"]
+[Orientation "white"]
+
+20. Rxf2 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/bd7b7c46-d610-11ec-b6c6-78ac4409ff3c"]
+[Date "2022.05.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1b1kbnr/ppp2ppp/2n5/3q4/2P1p3/3B1N2/PP1P1PPP/RNBQ1RK1 b kq - 0 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Qxd3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/fb05ea28-cfbd-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/ppp2ppp/8/2bPN3/2B3Q1/4p3/PPPP1qPP/RNBK3R w kq - 0 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. Qxc8+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/3c364d4d-d74d-11ef-85b7-21e29d01000f"]
+[Date "2025.01.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r2qk2r/2p2p2/2n2n2/1B1p3p/3Pp1pP/2P1P1P1/PP3P2/R2QK2R w KQkq - 0 18"]
+[SetUp "1"]
+[Orientation "white"]
+
+18. Bxc6+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/c5baa74d-0f8b-11f0-a0dd-ce543c01000f"]
+[Date "2025.04.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/p4ppp/2p4n/qp2N3/4pQ2/1P1P4/1PP2PPP/RNB1K2R w KQkq - 1 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. Rxa5 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/daily/4307b94e-d76a-11ec-801c-5e7dc201000b"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, daily"]
+[Result "*"]
+[FEN "r3kbnr/p1B1p3/b1n2p2/2pP2p1/1p5p/5P2/PPP3PP/R3KBNR w KQkq - 2 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. Bxa6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/23827102-6383-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bqk1nr/ppp3pp/2np1p2/4p3/1P2PP2/2PP1NPB/P4K1P/RNBQ3R b kq - 1 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... Bxh3 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/4645367c-d220-11ec-b6c6-78ac4409ff3c"]
+[Date "2022.05.12"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "6r1/Np1Q1k1p/pB1p1p1q/5b2/5n2/5NP1/PP2B2P/2R2RK1 b - - 3 27"]
+[SetUp "1"]
+[Orientation "black"]
+
+27... Bxd7 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/8104de6f-ec0b-11ef-b2f1-db2e2701000f"]
+[Date "2025.02.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "rn2k2r/ppp2ppp/8/3q4/1b2B3/4PN1P/P2P1QP1/R1B1K2R b KQkq - 0 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Qxe4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/43db8aa5-fe1e-11ef-9793-f95eb901000f"]
+[Date "2025.03.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/1p3p1p/p2p4/q2N4/1n1Pn3/4P3/P1Q2PPP/R3KB1R w KQkq - 0 15"]
+[SetUp "1"]
+[Orientation "white"]
+
+15. Qxe4+ Be6 16. Nxb4 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/3c364d4d-d74d-11ef-85b7-21e29d01000f"]
+[Date "2025.01.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "r2qk2r/2p2p2/2n2n2/1B1p2pp/3Pp3/2P1P1PP/PP3P2/R2QK2R w KQkq - 0 17"]
+[SetUp "1"]
+[Orientation "white"]
+
+17. Bxc6+ *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/1da1c42f-7b1e-11ee-a222-307c3701000f"]
+[Date "2023.11.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, bullet"]
+[Result "*"]
+[FEN "rn1q1rk1/pbpp1p1p/1p2pp2/2b5/2B5/2NP4/PPPN1P1P/R1BQK2R b KQ - 3 10"]
+[SetUp "1"]
+[Orientation "black"]
+
+10... Bxh1 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/fc6c78f1-e290-11ef-8b38-d00abe01000f"]
+[Date "2025.02.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "r5k1/p4ppp/1p2p3/2p5/PPQ3P1/3B1b1P/3KRP2/q4R2 b - - 3 26"]
+[SetUp "1"]
+[Orientation "black"]
+
+26... Qxf1 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/0f117b79-e128-11ef-be29-ab856f01000f"]
+[Date "2025.02.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 30, rapid"]
+[Result "*"]
+[FEN "8/p6B/b1pkp3/2Np2PP/1p6/2P1P3/PP5r/3K4 w - - 3 30"]
+[SetUp "1"]
+[Orientation "white"]
+
+30. Nxa6 Rxh5 31. g6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/a38bd965-9363-11ed-90fb-78ac4409ff3c"]
+[Date "2023.01.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "1k1r1bnr/ppp3pp/3pBp2/3Np3/3nP3/3PB3/PPP2PPP/R2K3R b - - 7 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Nxe6 *
+
+[Event "Hanging piece"]
+[Site "https://www.chess.com/game/live/f1458217-2f87-11f0-97da-20baf501000f"]
+[Date "2025.05.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/pp1n1ppp/2pbpn2/3p1b2/B2P1B2/2N1PQ2/PPP2PPP/2KR2NR w - - 2 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. Bxd6 *

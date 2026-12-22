@@ -1,0 +1,831 @@
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/c0d5f3ae-fa84-11f1-aca0-68afda01000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, bullet"]
+[Result "*"]
+[FEN "3k1bnr/p2Rpppp/1p6/1B3b2/8/4PP2/PP2KP1P/R1B5 b - - 0 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Bxd7 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/1a62e0d3-e613-11f0-9cfc-7c4ed201000f"]
+[Date "2025.12.31"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/p1Nn1ppp/b4n2/4p3/2Q1P3/6P1/PP1B1P1P/R3KB1R b KQ - 2 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Bxc4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/2d33d801-e611-11f0-9cfc-7c4ed201000f"]
+[Date "2025.12.31"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qk2r/1ppb1ppp/p1nb1n2/PP1pp3/Q7/2P1P3/3P1PPP/RNB1KBNR w KQkq - 1 8"]
+[SetUp "1"]
+[Orientation "white"]
+
+8. bxc6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/bfc4b7f8-02c1-11f1-9115-7f296101000f"]
+[Date "2026.02.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r1bqk1nr/ppp1Nppp/8/8/2Pn4/8/PP2QPPP/R1B1KBNR b KQkq - 0 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Nxe2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/7940be19-fbbe-11f1-ae37-50203401000f"]
+[Date "2026.12.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 3, bullet"]
+[Result "*"]
+[FEN "rnbqkbnr/pppp1ppp/8/8/2Pp4/2N5/PP2PPPP/R1BQKBNR b KQkq - 1 3"]
+[SetUp "1"]
+[Orientation "black"]
+
+3... dxc3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/d241ccb8-4ff7-11f1-9907-13a8bd01000f"]
+[Date "2026.05.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/1pn3bp/p1p2pp1/4N1B1/3NP1b1/8/PPB2PPP/R2Q1RK1 b - - 0 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Bxd1 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/e39fd012-2eac-11f1-8a8e-dfd12001000f"]
+[Date "2026.04.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "3rk1nr/1p2q2p/pQn2p2/6N1/6PB/2P4P/P4P2/R4K1R b k - 0 20"]
+[SetUp "1"]
+[Orientation "black"]
+
+20... fxg5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/9c933cab-03cd-11f1-8ac0-61c67401000f"]
+[Date "2026.02.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "4r1k1/p1p3p1/1p5p/5pN1/5P1P/8/PP4P1/3R2K1 b - - 0 25"]
+[SetUp "1"]
+[Orientation "black"]
+
+25... hxg5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/42b1ecd8-fb78-11f1-bdaf-8dede301000f"]
+[Date "2026.12.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, bullet"]
+[Result "*"]
+[FEN "rn2k2r/pp2n1pp/3b4/2p2b2/2B5/6Q1/PP1N1PPP/R1B2RK1 b kq - 0 16"]
+[SetUp "1"]
+[Orientation "black"]
+
+16... Bxg3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/3c4451ed-0950-11f1-86b0-44f53a01000f"]
+[Date "2026.02.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/3b1ppp/p7/3pp3/Bn1N4/4PP2/PP2N1PP/R1BQ1RK1 b kq - 1 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... exd4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/d5310434-3106-11f1-be91-4f387601000f"]
+[Date "2026.04.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 34, rapid"]
+[Result "*"]
+[FEN "3r2k1/7p/p3b1p1/5p2/2q2R2/P6P/4n1P1/1Q5K w - - 4 35"]
+[SetUp "1"]
+[Orientation "white"]
+
+35. Rxc4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/30080d50-fb77-11f1-898e-5a07d901000f"]
+[Date "2026.12.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 8, bullet"]
+[Result "*"]
+[FEN "r1b1kbnr/pp2pppp/2p5/2np4/3P1B2/P1q1P3/2PN1PPP/1R1QKB1R w Kkq - 2 9"]
+[SetUp "1"]
+[Orientation "white"]
+
+9. dxc5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/5a74555b-464f-11f1-80e2-8556be01000f"]
+[Date "2026.05.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "r1b2r1k/p4pp1/8/2q5/1bppPR1P/P7/1PQ3P1/RN5K w - - 0 23"]
+[SetUp "1"]
+[Orientation "white"]
+
+23. axb4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/5a74555b-464f-11f1-80e2-8556be01000f"]
+[Date "2026.05.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r1b2r1k/pp2bpp1/4p3/3q4/2NpnB1P/5P2/PPQ3P1/RN2K2R w KQ - 0 16"]
+[SetUp "1"]
+[Orientation "white"]
+
+16. fxe4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/eb906b0d-0c60-11f1-9015-a4964e01000f"]
+[Date "2026.02.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/2p2pb1/pp4bp/3p4/3nNBP1/1Q5P/PPP4R/2KR1BN1 b - - 0 18"]
+[SetUp "1"]
+[Orientation "black"]
+
+18... Nxb3+ *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/971dc349-e668-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r1b1k3/pp1n1p1Q/8/4p1B1/8/2N3qK/PPP4P/R3b1NR w q - 4 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. hxg3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/42d1c39c-64a5-11f0-86e3-a0369feff220"]
+[Date "2025.07.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r3kr2/ppp4Q/2n3p1/1B2p3/Pb4b1/BPN1P1P1/2P4P/R1K2qNR w q - 7 17"]
+[SetUp "1"]
+[Orientation "white"]
+
+17. Bxf1 Rxf1+ 18. Kb2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/317d5df1-2f89-11f0-9c7e-fe044b01000f"]
+[Date "2025.05.12"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "r6r/ppkQn1pp/5nq1/8/8/5PP1/PPP4P/3RKB1R b K - 1 22"]
+[SetUp "1"]
+[Orientation "black"]
+
+22... Nxd7 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/00eca5e9-db9d-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1bk2nr/ppppQ2p/6p1/6B1/2B5/7N/P4PPP/qN2K2R b K - 0 13"]
+[SetUp "1"]
+[Orientation "black"]
+
+13... Nxe7 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/0d340bcb-8349-11ee-a908-2af57a01000f"]
+[Date "2023.11.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "5b1r/7p/1R6/6p1/kQ6/1p6/5PPP/6K1 b - - 1 37"]
+[SetUp "1"]
+[Orientation "black"]
+
+37... Bxb4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/317d5df1-2f89-11f0-9c7e-fe044b01000f"]
+[Date "2025.05.12"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "3r3r/pp2n1pp/5nq1/1P6/k2Q4/5PP1/P1P4P/3RKB1R b K - 0 26"]
+[SetUp "1"]
+[Orientation "black"]
+
+26... Rxd4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/74ae58a9-7343-11ee-af41-70686e01000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "2kr2nr/ppp3pp/5p2/2q5/1bK1N2B/8/P1Q2PPP/R6R w - - 5 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. Nxc5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/87a9a715-c5f0-11ef-8893-df8f3801000f"]
+[Date "2024.12.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnk4r/ppp2Qpp/4N3/2q2b2/1b2n3/8/PP1P1PPP/RNB1KB1R w KQ - 1 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Nxc5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/779bfa2e-8146-11f0-bee5-a0369feff220"]
+[Date "2025.08.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "2k5/pp2Q3/4P3/6p1/5rK1/2P3P1/PP6/7q w - - 6 34"]
+[SetUp "1"]
+[Orientation "white"]
+
+34. gxf4 Qh4+ 35. Kf5 Qxf4+ 36. Kg6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/625dd4a1-8c76-11ee-b754-87410f01000f"]
+[Date "2023.11.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r3k2r/p4pp1/2N1q2p/3P2bR/6P1/2Nb4/PP3PK1/4Q3 w kq - 0 20"]
+[SetUp "1"]
+[Orientation "white"]
+
+20. dxe6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/4358d070-7671-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r3k2r/pQ2bppp/2p5/6Bb/4n3/N1P2P1P/PP1qK1P1/n4BNR w kq - 1 16"]
+[SetUp "1"]
+[Orientation "white"]
+
+16. Bxd2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/bfb90f5a-14f3-11f0-8731-6cfe544c0428"]
+[Date "2025.04.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "rn1qk2r/3b1ppp/p3p3/1p2N1n1/7P/1PP2Q2/2P2PP1/R1B2RK1 b kq - 0 15"]
+[SetUp "1"]
+[Orientation "black"]
+
+15... Nxf3+ *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/c08f3cd3-70fe-11ed-99ed-78ac4409ff3c"]
+[Date "2022.11.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "6r1/4kp1R/b1p5/3p4/3P4/2P3P1/q1P1QPB1/4K3 b - - 2 23"]
+[SetUp "1"]
+[Orientation "black"]
+
+23... Bxe2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/163a26ea-cc8d-11f0-b1f3-5623b701000f"]
+[Date "2025.11.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r1b1Qk2/2p3p1/p2q1n1p/1p1p2B1/3P4/1B6/PP3PPP/R3R1K1 b - - 1 20"]
+[SetUp "1"]
+[Orientation "black"]
+
+20... Nxe8 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/4cc85fe5-c1ef-11f0-bb4b-a0369feff220"]
+[Date "2025.11.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r2qk2r/ppp1p1b1/8/5B2/4PP1p/2QP3P/PPP5/2KR3R b kq - 0 18"]
+[SetUp "1"]
+[Orientation "black"]
+
+18... Bxc3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/ee810b35-a646-11ee-8814-b0016101000f"]
+[Date "2023.12.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "2rqk1nr/p4ppp/2b1p3/8/1b1PQB2/2N5/PP2PPPP/2KR1BNR b k - 7 12"]
+[SetUp "1"]
+[Orientation "black"]
+
+12... Bxe4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/bd0ec51a-13dc-11f0-8731-6cfe544c0428"]
+[Date "2025.04.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "rn1k4/pp1Q3p/8/8/2q1P3/7N/PPP2r1P/2KR3R b - - 0 19"]
+[SetUp "1"]
+[Orientation "black"]
+
+19... Nxd7 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/91a19dca-1265-11f0-8731-6cfe544c0428"]
+[Date "2025.04.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/p2p1p1p/1p3Bp1/2p1p3/2BnP3/3P1Q2/PPP2PPP/R3K1NR b KQkq - 0 10"]
+[SetUp "1"]
+[Orientation "black"]
+
+10... Nxf3+ 11. Nxf3 Qxf6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/735dcb7b-9d08-11ee-a2be-63d9b901000f"]
+[Date "2023.12.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "3r3k/p1p1nBpp/bp3p2/8/q1P2B2/2PQ2P1/P4P1P/3RK2R b K - 0 19"]
+[SetUp "1"]
+[Orientation "black"]
+
+19... Rxd3 20. Rxd3 g5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/636fbc43-d162-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/pp3ppp/2p2qb1/3pP3/5nPP/3B2K1/PPPP1P2/RNBQ1R2 w kq - 5 14"]
+[SetUp "1"]
+[Orientation "white"]
+
+14. exf6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/f1458217-2f87-11f0-97da-20baf501000f"]
+[Date "2025.05.12"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r2q1r1k/p2n2pp/2pb1p2/1p1p1QN1/3P1B2/1BN1P3/PPP2n1P/2KR3R b - - 2 15"]
+[SetUp "1"]
+[Orientation "black"]
+
+15... fxg5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/c1ac24e7-03db-11ef-a474-69811b01000f"]
+[Date "2024.04.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "3k3r/pp3ppp/1N2p3/3p4/q2P1P2/b3PN2/2bn2PP/R3KB1R w KQ - 0 17"]
+[SetUp "1"]
+[Orientation "white"]
+
+17. Nxa4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/c5ca6fdf-c897-11ef-8893-df8f3801000f"]
+[Date "2025.01.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rn2k2r/ppp2ppp/8/2bPNb2/2B2P2/4n1qP/PPPPK3/RNBQ1R2 w kq - 2 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. dxe3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/46ae4073-da7b-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "rk1B3r/ppp4p/4B1p1/n3pb2/4p2P/1QP5/PP3PP1/2K4R b - - 0 21"]
+[SetUp "1"]
+[Orientation "black"]
+
+21... Nxb3+ *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/a291e66f-fe55-11ee-8c13-e7c5e001000f"]
+[Date "2024.04.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, blitz"]
+[Result "*"]
+[FEN "r4rk1/ppp1q2p/2n5/1BNp2pP/4R3/8/PPPP4/RNBK4 w - - 2 17"]
+[SetUp "1"]
+[Orientation "white"]
+
+17. Rxe7 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/43eb9e65-141c-11f0-8c25-b4c1d001000f"]
+[Date "2025.04.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/pppp1p1p/5Bp1/4p3/2BnP3/3P1Q2/PPP2PPP/RN2K1NR b KQkq - 0 6"]
+[SetUp "1"]
+[Orientation "black"]
+
+6... Nxf3+ *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/ee0261eb-a6f0-11ef-bd41-e069bd01000f"]
+[Date "2024.11.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, bullet"]
+[Result "*"]
+[FEN "rn2kb1r/p1p1pppp/2q2n2/5bN1/1p1PpB2/2N5/PPP1QPPP/R3KB1R b KQkq - 1 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... bxc3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/625dd4a1-8c76-11ee-b754-87410f01000f"]
+[Date "2023.11.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r3k2r/p4ppp/2N1q3/3P2b1/6P1/2Nb4/PP3PK1/4Q2R w kq - 5 19"]
+[SetUp "1"]
+[Orientation "white"]
+
+19. dxe6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/9354d708-7b1e-11ee-b60d-fd200401000f"]
+[Date "2023.11.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, bullet"]
+[Result "*"]
+[FEN "r1b2b1r/p1B1kBpp/2PR4/4N3/4n3/1p6/1P3PPP/4K2R b K - 0 18"]
+[SetUp "1"]
+[Orientation "black"]
+
+18... Nxd6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/8a3c4eec-22f7-11f0-98a9-a0062d01000f"]
+[Date "2025.04.26"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/pp1bpp1p/n1p2npB/2Q5/2BP4/2N2N2/PPP2PPP/R3K2R b KQ - 2 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Nxc5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/011b456c-7d1a-11ee-aa94-3530da01000f"]
+[Date "2023.11.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r1bq1r1k/pp4pp/3P4/3B4/3ppPnB/4b3/PP4PP/RN1QK2R w KQ - 3 16"]
+[SetUp "1"]
+[Orientation "white"]
+
+16. Bxd8 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/26ee29db-304e-11f0-b99b-e55e6801000f"]
+[Date "2025.05.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rn2k2r/ppp2ppp/3p1q1n/4P3/5Pb1/3N2P1/PPPPN2b/R1BQKB2 w Qkq - 1 12"]
+[SetUp "1"]
+[Orientation "white"]
+
+12. exf6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/1c1d6a9b-93a9-11ee-aee1-751e3701000f"]
+[Date "2023.12.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "2kr1b1r/p1p3pp/8/4p1B1/2N1P2q/3K1n2/PPP3RP/RN1Q4 w - - 5 17"]
+[SetUp "1"]
+[Orientation "white"]
+
+17. Bxd8 Qxd8+ 18. Ke2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/43db8aa5-fe1e-11ef-9793-f95eb901000f"]
+[Date "2025.03.11"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 49, rapid"]
+[Result "*"]
+[FEN "8/8/2b5/2k4P/1p2Q3/p3KP1R/P5r1/8 b - - 0 49"]
+[SetUp "1"]
+[Orientation "black"]
+
+49... Bxe4 50. fxe4 Rxa2 51. h6 Rc2 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/4358d070-7671-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r7/p2kb1pp/2p5/5p1b/4n3/2P1KP1P/PP1B2P1/5BNR w - - 0 21"]
+[SetUp "1"]
+[Orientation "white"]
+
+21. fxe4 Bc5+ 22. Kd3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/1227327b-e471-11ee-a814-2c678701000f"]
+[Date "2024.03.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rnb1k2r/pp1p2bp/2p1n3/4Q3/1qP5/2N1BN2/PP3PPP/R3KB1R b KQkq - 1 11"]
+[SetUp "1"]
+[Orientation "black"]
+
+11... Bxe5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/62a7d250-79f1-11f0-bee5-a0369feff220"]
+[Date "2025.08.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "3r3r/1pp4p/5k1b/p1n4b/4R1P1/3B4/PPP1N2B/3KR3 b - - 0 28"]
+[SetUp "1"]
+[Orientation "black"]
+
+28... Nxe4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/81551b2f-cdd1-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, blitz"]
+[Result "*"]
+[FEN "r3kb1r/pp2pppp/2np4/qBp3N1/3Pn1b1/N1P5/PP3PPP/R1BQ1RK1 b kq - 1 8"]
+[SetUp "1"]
+[Orientation "black"]
+
+8... Bxd1 9. Bxc6+ bxc6 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/da3642dd-7dd1-11ee-917a-bd269501000f"]
+[Date "2023.11.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "rnb2r2/p3k1pp/2p2n1b/qp2N3/2BP4/2N1P3/PP1Q1PPP/R4RK1 b - - 3 15"]
+[SetUp "1"]
+[Orientation "black"]
+
+15... bxc4 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/4f6146df-bcaa-11ec-b2c1-78ac4409ff3c"]
+[Date "2022.04.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "rn3k1r/ppp3pp/3pB3/2b3q1/8/3pQP2/PPPN1PbP/R1B2RK1 b - - 1 14"]
+[SetUp "1"]
+[Orientation "black"]
+
+14... Bxe3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/112eb043-7a87-11ee-a222-307c3701000f"]
+[Date "2023.11.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rn1q1rk1/pb1p1ppp/1p2p3/4Q1B1/1bB5/2n2N2/PPP2PPP/R3K2R w KQ - 2 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. Bxd8 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/f4e4befd-69a4-11f0-9740-f690a301000f"]
+[Date "2025.07.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/p3pppp/1qp1bn2/1N6/1p1PPB2/8/PPPQ2PP/R3KBNR b KQkq - 2 9"]
+[SetUp "1"]
+[Orientation "black"]
+
+9... cxb5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/80d9d0f5-7c58-11f0-bee5-a0369feff220"]
+[Date "2025.08.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "rn1q1rk1/pp3ppp/4p3/2bpP1B1/6PP/2P5/PP6/RN1QK1NB w Q - 0 13"]
+[SetUp "1"]
+[Orientation "white"]
+
+13. Bxd8 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/16f45dd8-605a-11ed-843a-78ac4409ff3c"]
+[Date "2022.11.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "4rrk1/1p2bppp/pq3n2/1Np1Q3/2BPP3/1PB5/R5PP/5RK1 b - - 0 19"]
+[SetUp "1"]
+[Orientation "black"]
+
+19... axb5 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/0addf4d8-5c51-11f0-9740-f690a301000f"]
+[Date "2025.07.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "r7/pp3ppp/1k2p3/8/1B6/4bB2/PP2N1PP/K1rb3R w - - 2 25"]
+[SetUp "1"]
+[Orientation "white"]
+
+25. Nxc1 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/8759fda0-ee87-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "2kr2nr/pp4pp/3q1p2/1NbPnbB1/B7/7P/PPP2PP1/R2Q1RK1 w - - 0 15"]
+[SetUp "1"]
+[Orientation "white"]
+
+15. Nxd6+ *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/912196fa-c8b8-11ef-aa66-6dda8e01000f"]
+[Date "2025.01.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r1bk2B1/p2Rn2p/8/q1p3Q1/4P3/2P2N2/1PK2PPP/q2R4 b - - 0 19"]
+[SetUp "1"]
+[Orientation "black"]
+
+19... Bxd7 20. Rxa1 Qxa1 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/42d1c39c-64a5-11f0-86e3-a0369feff220"]
+[Date "2025.07.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 30, rapid"]
+[Result "*"]
+[FEN "2kr4/ppp5/8/1B2q3/P3pR2/1PNnP1P1/1KP4P/R7 w - - 2 31"]
+[SetUp "1"]
+[Orientation "white"]
+
+31. cxd3 *
+
+[Event "Capturing a more valuable piece"]
+[Site "https://www.chess.com/game/live/40a40db9-b92f-11f0-8628-a0369feff220"]
+[Date "2025.11.04"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r3kb1r/ppp1pp1p/5p2/8/1qP3b1/3P1n2/P2N1PPP/1R1QKB1R w Kkq - 0 11"]
+[SetUp "1"]
+[Orientation "white"]
+
+11. gxf3 *

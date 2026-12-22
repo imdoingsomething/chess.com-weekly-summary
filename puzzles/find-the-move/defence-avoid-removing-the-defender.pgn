@@ -1,0 +1,64 @@
+[Event "Defence - avoid Removing the defender"]
+[Site "https://www.chess.com/game/live/382b64fb-faf7-11f1-bdaf-8dede301000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 29, rapid"]
+[Result "*"]
+[FEN "2QR1bk1/5r1p/p5pq/2p5/1p3r2/2B5/PP4PP/4R1K1 w - - 0 29"]
+[SetUp "1"]
+[Orientation "white"]
+
+29. Bd2 Qh4 30. g3 *
+
+[Event "Defence - avoid Removing the defender"]
+[Site "https://www.chess.com/game/live/170fd29f-a32e-11ee-8814-b0016101000f"]
+[Date "2023.12.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "6r1/8/7p/1Q1P1b2/p4k2/P3R3/2r2PK1/8 w - - 1 40"]
+[SetUp "1"]
+[Orientation "white"]
+
+40. Kf1 *
+
+[Event "Defence - avoid Removing the defender"]
+[Site "https://www.chess.com/game/live/5bc5462b-b076-11f0-908b-a37f0d01000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r4rk1/pp3ppp/2n2n2/6B1/1b1qp1bQ/1BN5/PP2NPPP/2R1K2R b K - 3 15"]
+[SetUp "1"]
+[Orientation "black"]
+
+15... Bxe2 *
+
+[Event "Defence - avoid Removing the defender"]
+[Site "https://www.chess.com/game/live/61f5638b-92bd-11ee-80af-c1eb3b01000f"]
+[Date "2023.12.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "6k1/8/P7/2b2p1p/5Kp1/2P5/7P/8 b - - 1 40"]
+[SetUp "1"]
+[Orientation "black"]
+
+40... h4 *
+
+[Event "Defence - avoid Removing the defender"]
+[Site "https://www.chess.com/game/live/0fc1950d-9377-11ee-b59b-d9420301000f"]
+[Date "2023.12.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 42, rapid"]
+[Result "*"]
+[FEN "8/b6p/8/pP6/Pk5p/5K2/4Bp1P/8 w - - 6 42"]
+[SetUp "1"]
+[Orientation "white"]
+
+42. b6 Bxb6 43. Bb5 *
