@@ -40,3 +40,20 @@ Make sure to use the full path to your Python interpreter and script file.
 - [Chess.com API](https://www.chess.com/news/view/published-data-api)
 - Pillow (for image generation)
 - Discord Webhook API
+
+## 🔍 Game analysis and training puzzles
+
+Results: [reports/analysis.md](reports/analysis.md). Puzzle PGNs are in `puzzles/`.
+
+To rebuild (needs Stockfish, e.g. `apt-get install stockfish`):
+
+```bash
+pip install -r requirements.txt
+python scripts/fetch_pgns.py WizardinOzz      # games -> data/pgn/
+python scripts/analyze.py WizardinOzz         # engine pass; several hours from scratch, resumable
+python scripts/report.py WizardinOzz          # reports/ and puzzles/
+```
+
+`report.py` rewrites `reports/stats.md`, `mistakes.csv` and `puzzles/`;
+`reports/analysis.md` is a written summary and is not regenerated.
+The engine cache in `data/cache/` is not committed.

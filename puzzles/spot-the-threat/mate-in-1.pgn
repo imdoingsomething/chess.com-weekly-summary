@@ -1,0 +1,647 @@
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/65606b60-fc8a-11f1-ae37-50203401000f"]
+[Date "2026.12.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 22, bullet"]
+[Result "*"]
+[FEN "7r/5k1p/3b1p1n/4q1p1/Q7/4P3/PP3PPP/R1B2RK1 b - - 2 22"]
+[SetUp "1"]
+
+22... Qxh2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/d5bff8d5-ed3a-11f1-961d-3b335401000f"]
+[Date "2026.12.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "r1b2rk1/1p3ppp/pq2p3/3pP1NP/5n2/P1pQ4/1PP3PK/1R3B1R w - - 1 18"]
+[SetUp "1"]
+
+18. Qxh7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/ac9132fe-fa84-11f1-8c8c-720f0801000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, bullet"]
+[Result "*"]
+[FEN "rnbqkbnr/pppp3p/6p1/4p3/2B1p3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 0 5"]
+[SetUp "1"]
+
+5. Qf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1682530a-fa85-11f1-bcf6-879ced01000f"]
+[Date "2026.12.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 2, bullet"]
+[Result "*"]
+[FEN "rnbqkbnr/ppppp2p/8/5pp1/4P3/5Q2/PPPP1PPP/RNB1KBNR w KQkq - 0 3"]
+[SetUp "1"]
+
+3. Qh5# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/b0732d6a-2ae9-11f0-88fd-8ff14001000f"]
+[Date "2025.05.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 44, rapid"]
+[Result "*"]
+[FEN "5k2/2R5/4KP2/p7/8/5b1r/8/1q6 w - - 0 45"]
+[SetUp "1"]
+
+45. Rc8# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/d172bf3d-e19c-11ee-a814-2c678701000f"]
+[Date "2024.03.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "4k2r/ppp2pRp/5n2/1NB1p3/2P1P3/5q1b/PPP2P1P/3R2K1 w k - 2 17"]
+[SetUp "1"]
+
+17. Nxc7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1d62366c-017d-11ef-9ad1-ce9c6f01000f"]
+[Date "2024.04.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n5/3p2N1/1b2nQ2/8/PPPP1PPP/RNB1KB1R w KQkq - 2 8"]
+[SetUp "1"]
+
+8. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/4de39cd5-02d7-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, blitz"]
+[Result "*"]
+[FEN "r1b4N/pp1pk1pp/8/q3pQ2/2B1n3/4P3/PP3PPP/R2K2NR b - - 0 15"]
+[SetUp "1"]
+
+15... Qd2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1b17dcf4-62b0-11f0-86e3-a0369feff220"]
+[Date "2025.07.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2qk2r/ppp3pp/4Np2/4P3/2Q1nBb1/2P1P3/P4PPP/3RKB1R b Kkq - 2 13"]
+[SetUp "1"]
+
+13... Qxd1# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/a77a2051-db83-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "6k1/p4p1p/6pQ/3p4/q1pB4/3b4/P4PPP/2K5 w - - 1 29"]
+[SetUp "1"]
+
+29. Qg7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/c1d4759a-b5e5-11f0-b305-a0369feff220"]
+[Date "2025.10.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "rn3rk1/p4ppp/1p1bp3/1P6/P1PP2P1/3QPb2/N1BK1P2/q7 w - - 0 23"]
+[SetUp "1"]
+
+23. Qxh7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/c32e10c8-cfbc-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, blitz"]
+[Result "*"]
+[FEN "r1bqkbnr/ppp2ppp/2np4/4p2Q/2B1P3/8/PPPP1PPP/R1B1K2R w KQkq - 2 4"]
+[SetUp "1"]
+
+4. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/a3d3f702-548e-11ed-8792-78ac4409ff3c"]
+[Date "2022.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "2kr4/pbp4p/1p4p1/4Q3/4nB2/8/PPN2nPP/3qR1K1 w - - 5 27"]
+[SetUp "1"]
+
+27. Qxc7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/4e54967d-d997-11ef-abcb-5870d201000f"]
+[Date "2025.01.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "4k2r/5ppp/2N1p3/p4b2/3q2n1/5PP1/PP1BP2P/R2QK2R b KQk - 2 19"]
+[SetUp "1"]
+
+19... Qf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/a2b434df-9228-11ee-a446-b940fe01000f"]
+[Date "2023.12.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r3qrk1/ppp2ppp/3p1P1B/3P4/3b4/6Q1/Pp3PPP/1b3RK1 w - - 0 17"]
+[SetUp "1"]
+
+17. Qxg7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/cca0841f-96e6-11ee-9a37-50ec3501000f"]
+[Date "2023.12.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r1b1r3/pp1nq1kp/3p2P1/3Q4/3p1P2/1P6/P1P1B1P1/RNB1K2R b KQ - 0 19"]
+[SetUp "1"]
+
+19... Qxe2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/9f151599-5a17-11ed-8568-78ac4409ff3c"]
+[Date "2022.11.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "2r2rk1/pp2qp1p/4p1pQ/1B1p1b2/3P2nR/2P1P3/PP4PP/R5K1 w - - 6 22"]
+[SetUp "1"]
+
+22. Qxh7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/f5d35420-652b-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/p1p3bp/7B/1p3p2/1P1p2Q1/P3P2P/2P2PP1/3R2K1 w - - 0 21"]
+[SetUp "1"]
+
+21. Qxg7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/75182746-c94b-11ec-b84c-78ac4409ff3c"]
+[Date "2022.05.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, blitz"]
+[Result "*"]
+[FEN "rnb1k2r/p6p/1pp1p1pb/4Pp2/3qnN2/P1PB1PP1/1P5P/R1BQK1NR b KQkq - 0 11"]
+[SetUp "1"]
+
+11... Qf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/9d269143-c8bc-11ec-b84c-78ac4409ff3c"]
+[Date "2022.04.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, blitz"]
+[Result "*"]
+[FEN "rnbk3r/pppp1Qpp/7q/4P3/2BbN1n1/8/PPP2PPP/R1B2RK1 b - - 2 11"]
+[SetUp "1"]
+
+11... Qxh2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/43452f1c-9369-11ed-90fb-78ac4409ff3c"]
+[Date "2023.01.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/p1p2ppp/1p2p3/2b1P1NQ/2p5/8/PP1PKPPP/n1B4R w - - 0 15"]
+[SetUp "1"]
+
+15. Qxh7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/df56ec42-7a72-11ee-9b7f-1616fd01000f"]
+[Date "2023.11.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/p1pp1ppp/1p2p3/4P1N1/5Q2/8/PP3PPP/nNBK3R w kq - 0 10"]
+[SetUp "1"]
+
+10. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/784acdda-1b2a-11f0-8731-6cfe544c0428"]
+[Date "2025.04.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "1Bk5/pp3ppp/8/8/qP6/3r1PQ1/4r1PP/5RK1 w - - 2 25"]
+[SetUp "1"]
+
+25. Qc7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/14c7e2b2-d358-11ed-97b1-6cfe544c0428"]
+[Date "2023.04.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "N1bk1b1r/pp1ppppp/8/1Nq1n3/4PBn1/8/PPP2PPP/R2QKB1R b KQ - 0 10"]
+[SetUp "1"]
+
+10... Qxf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/5a29df3a-d5cd-11ef-9086-6fd5ac01000f"]
+[Date "2025.01.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r3kr2/pp2b1Qp/2q5/3N4/1n6/4PP2/PPP3PP/2KR3R b q - 2 18"]
+[SetUp "1"]
+
+18... Qxc2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1d4fa79f-0d66-11f0-8ce6-035d3501000f"]
+[Date "2025.03.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 30, rapid"]
+[Result "*"]
+[FEN "8/pp2n3/1rk5/1q6/3pN3/6QP/PPP1b1P1/1K5R w - - 3 31"]
+[SetUp "1"]
+
+31. Qd6# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/c3ae826a-7740-11ee-9fbc-bb967401000f"]
+[Date "2023.10.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "3k1r1r/pb1n1p1p/1p1p2p1/1PqP2P1/6Q1/1Rb4B/P1P1NR1P/6K1 w - - 0 26"]
+[SetUp "1"]
+
+26. Qxd7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/d3736dbb-7b07-11f0-bee5-a0369feff220"]
+[Date "2025.08.17"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/pp1p1ppp/2p2q2/2bPN3/4P3/8/PPP2PPP/RNBQKB1R b KQkq - 0 5"]
+[SetUp "1"]
+
+5... Qxf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/4ff13dbf-fdc4-11ec-88ef-78ac4409ff3c"]
+[Date "2022.07.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/pp2p1pp/2p2p2/8/1n1PbB2/2P2N2/PP1Q1PPP/2KR1B1R b kq - 0 9"]
+[SetUp "1"]
+
+9... Nxa2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1d4fa79f-0d66-11f0-8ce6-035d3501000f"]
+[Date "2025.03.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 32, rapid"]
+[Result "*"]
+[FEN "8/pp6/1rkn2Q1/1q6/3pN3/1P5P/P1P1b1P1/1K5R w - - 3 33"]
+[SetUp "1"]
+
+33. Qxd6# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/9eb8dad0-3c20-11f0-80bc-bcc8c601000f"]
+[Date "2025.05.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/ppP2p2/7p/8/6P1/6P1/PPP5/RN1QKB1q w Qkq - 0 14"]
+[SetUp "1"]
+
+14. Qd8# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/780aad61-0b75-11f0-9fbb-8dab2e01000f"]
+[Date "2025.03.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/pppp1ppp/5q2/4N3/2BPn3/8/PPP2PPP/RNBQK2R b KQkq - 0 5"]
+[SetUp "1"]
+
+5... Qxf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/f12d78e3-647e-11ee-b7dd-176a7e01000f"]
+[Date "2023.10.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/pppp1ppp/8/2b1p3/4P2q/2NP1N2/PPP2PPP/R1BQKB1R b KQkq - 2 4"]
+[SetUp "1"]
+
+4... Qxf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/e1000ad4-b06f-11f0-a829-974a0401000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1p1p/6p1/4p3/2BnP3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 2 5"]
+[SetUp "1"]
+
+5. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/71b80cf1-367b-11f0-85c2-acfa0901000f"]
+[Date "2025.05.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, blitz"]
+[Result "*"]
+[FEN "r1bqkbnr/ppp2ppp/2np4/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/b16c1f83-52fa-11f0-9493-59c71301000f"]
+[Date "2025.06.27"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/3p1n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 2 4"]
+[SetUp "1"]
+
+4. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/267b34d5-5626-11f0-9740-f690a301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 49, rapid"]
+[Result "*"]
+[FEN "7k/6n1/7K/3Q1Pp1/6P1/2q4P/8/8 b - - 0 49"]
+[SetUp "1"]
+
+49... Qf6# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/1f94c726-4e1c-11f0-af61-0e2fc501000f"]
+[Date "2025.06.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/pppp3p/5bp1/3Q4/2B2n2/8/PPPP1PPP/RNB1K1NR w KQkq - 2 11"]
+[SetUp "1"]
+
+11. Qf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/15365785-5ad5-11ed-8568-78ac4409ff3c"]
+[Date "2022.11.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp1ppp/8/4p3/1nB1P3/5Q2/PPPP1PPP/RNB1K1NR w KQkq - 4 4"]
+[SetUp "1"]
+
+4. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/267b34d5-5626-11f0-9740-f690a301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 51, rapid"]
+[Result "*"]
+[FEN "8/6nk/5P2/3Q2K1/6P1/7q/8/8 b - - 0 51"]
+[SetUp "1"]
+
+51... Qh6# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/66599724-56d7-11f0-91b1-f23cba01000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "3r1rk1/1p3p2/p5PQ/8/3P4/2P1n2P/PP3q2/2KR2R1 b - - 0 24"]
+[SetUp "1"]
+
+24... Qc2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/7f9aeabd-c98f-11ef-aa66-6dda8e01000f"]
+[Date "2025.01.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppp2ppp/3p4/2b1p1P1/2B1P1n1/5Q2/PPPP1P1P/RNB1K1NR w KQkq - 1 6"]
+[SetUp "1"]
+
+6. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/2f11204a-6bfb-11f0-bd21-ba19bd01000f"]
+[Date "2025.07.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 45, rapid"]
+[Result "*"]
+[FEN "8/2p3P1/p4Q2/Kp2r3/4r1k1/5n2/P7/8 b - - 3 45"]
+[SetUp "1"]
+
+45... Ra4# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/4f7181f9-4340-11ed-99dd-78ac4409ff3c"]
+[Date "2022.10.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/pppp1ppp/3b1n2/4p2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 4 4"]
+[SetUp "1"]
+
+4. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/d13edf18-e4b0-11ef-8960-bf4bd201000f"]
+[Date "2025.02.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnb1kbnr/pppp1ppp/8/4p3/4P2q/5N2/PPPPKPPP/RNBQ1B1R b kq - 3 3"]
+[SetUp "1"]
+
+3... Qxe4# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/e2b6dd71-4e15-11f0-9267-58655e01000f"]
+[Date "2025.06.20"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppp3pp/3p1pn1/2b1p3/P3P3/1Q6/BPPP1PPP/RNB1K1NR w KQkq - 0 7"]
+[SetUp "1"]
+
+7. Qf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/df7ecee6-55e3-11ed-8568-78ac4409ff3c"]
+[Date "2022.10.27"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "N1k4N/ppn3pp/4p3/3p4/3P4/4q3/PPQ1PnPP/1K2bB2 w - - 0 19"]
+[SetUp "1"]
+
+19. Qxc7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/a359365a-3068-11f0-8370-e3768b01000f"]
+[Date "2025.05.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/pppb1ppp/2n5/3Bp2Q/4P3/8/PPPP1PPP/RNB1K1NR w KQkq - 1 5"]
+[SetUp "1"]
+
+5. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/a2015d0e-381d-11ef-9580-1c9d6301000f"]
+[Date "2024.07.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "3rk2r/pp3Npp/2n2n2/4p3/2B1p1b1/2P1P1P1/PP3P1P/R1B1K2R b KQk - 0 15"]
+[SetUp "1"]
+
+15... Rd1# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/7d771ccc-c974-11ec-b84c-78ac4409ff3c"]
+[Date "2022.05.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, blitz"]
+[Result "*"]
+[FEN "2r1kbnr/2q3pp/Q2p4/p2p4/1P1BP3/8/1PP2PPP/2KR3R b k - 0 18"]
+[SetUp "1"]
+
+18... Qxc2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/6994539f-de46-11ef-9741-86e43b01000f"]
+[Date "2025.01.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 43, rapid"]
+[Result "*"]
+[FEN "3kq3/8/5R2/p2p1KPp/3P3P/8/8/8 b - - 1 43"]
+[SetUp "1"]
+
+43... Qe4# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/71c36da2-7678-11ee-af41-70686e01000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r2qk2r/pp1b1ppp/2nb4/3pN3/5Q2/8/PP3PPP/RNB1KB1R w KQkq - 0 12"]
+[SetUp "1"]
+
+12. Qxf7# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/62a7d250-79f1-11f0-bee5-a0369feff220"]
+[Date "2025.08.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 29, rapid"]
+[Result "*"]
+[FEN "3r3r/1pp4p/5k1b/p6P/4n3/3B4/PPP1N2B/3KR3 b - - 0 29"]
+[SetUp "1"]
+
+29... Nf2# *
+
+[Event "Mate in 1"]
+[Site "https://www.chess.com/game/live/0661d783-0059-11f0-80bf-8bba5f01000f"]
+[Date "2025.03.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 45, rapid"]
+[Result "*"]
+[FEN "2Q5/7k/6r1/KPP5/8/3q4/8/8 b - - 0 45"]
+[SetUp "1"]
+
+45... Qa3# *

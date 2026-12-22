@@ -1,0 +1,119 @@
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/7e33b232-5c63-11f0-9493-59c71301000f"]
+[Date "2025.07.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 41, rapid"]
+[Result "*"]
+[FEN "2b1R3/5kpp/8/p2KQ3/6p1/1P4P1/P6P/3q4 w - - 1 41"]
+[SetUp "1"]
+
+41. Kc5 Qd7 42. Rh8 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/96370315-feeb-11ec-9220-78ac4409ff3c"]
+[Date "2022.07.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "Q7/ppkbp2p/6p1/N1p5/8/2P4P/PP4PK/1q6 b - - 3 27"]
+[SetUp "1"]
+
+27... Qxb2 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/1c1d6a9b-93a9-11ee-aee1-751e3701000f"]
+[Date "2023.12.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/p1p3pp/3p3n/4p3/2B5/4P3/PPPN2bP/RNBQK1R1 b Qkq - 1 10"]
+[SetUp "1"]
+
+10... Qh4+ 11. Ke2 Qxh2 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/26ffaf56-b078-11f0-a829-974a0401000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "rn3b2/pppkpp1p/8/8/2pP1P2/4P1R1/PP3K1q/R1BQ4 w - - 10 23"]
+[SetUp "1"]
+
+23. Rg2 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/0b4e4c78-701c-11ee-af41-70686e01000f"]
+[Date "2023.10.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r2k2r1/pp3p1p/3b4/q1pP4/5PQ1/1PB5/n2P2PP/2K1R1NR w - - 0 18"]
+[SetUp "1"]
+
+18. Kb2 Qxc3+ 19. dxc3 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/d9af70f1-b9e8-11f0-8628-a0369feff220"]
+[Date "2025.11.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "2Q1R3/pp3p2/2k5/4p1P1/1P6/5K2/q2r4/8 b - - 13 40"]
+[SetUp "1"]
+
+40... Kb6 41. Qc5+ Ka6 42. b5+ Ka5 43. Qxa7+ Kb4 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/10c4b6db-0667-11ef-8a15-f5237801000f"]
+[Date "2024.04.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r3kb1r/p4pp1/5n1p/q2pp3/bP5B/2P2P2/P1B2P1P/RN1QK2R b KQkq - 2 15"]
+[SetUp "1"]
+
+15... Bxc2 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/86c9ede3-40cc-11ed-99dd-78ac4409ff3c"]
+[Date "2022.09.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 35, rapid"]
+[Result "*"]
+[FEN "6k1/1p3r1p/pr1b2p1/3Q2P1/8/2K5/PP1R4/8 w - - 3 35"]
+[SetUp "1"]
+
+35. Rf2 Be5+ 36. Kc4 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/4f6146df-bcaa-11ec-b2c1-78ac4409ff3c"]
+[Date "2022.04.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "8/pp5p/7k/3p2N1/5nP1/3P3K/PPr5/5R2 w - - 0 37"]
+[SetUp "1"]
+
+37. Rxf4 *
+
+[Event "Defence - avoid Check-driven combination"]
+[Site "https://www.chess.com/game/live/10c4b6db-0667-11ef-8a15-f5237801000f"]
+[Date "2024.04.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r6r/p2k1pp1/7p/q2pp3/1b3P1B/2P5/P4P1P/RN1QK2R b KQ - 0 18"]
+[SetUp "1"]
+
+18... Bxc3+ 19. Nxc3 Qxc3+ *

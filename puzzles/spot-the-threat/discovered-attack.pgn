@@ -1,0 +1,251 @@
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/be07a252-ffda-11f0-81fd-129ed601000f"]
+[Date "2026.02.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, blitz"]
+[Result "*"]
+[FEN "5rk1/pppR1pp1/8/6N1/2B5/4r3/PPP1nnPP/1K2R3 b - - 2 20"]
+[SetUp "1"]
+
+20... Nc3+ 21. bxc3 Rxe1+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/e104ff4d-378e-11f0-b233-6cfe544c0428"]
+[Date "2025.05.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "4r1k1/pp4pp/5p2/8/PP3B2/6PP/3K4/R4B1q w - - 0 27"]
+[SetUp "1"]
+
+27. Bc4+ Kh8 28. Rxh1 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/c9ae14a8-b1ae-11f0-a829-974a0401000f"]
+[Date "2025.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "5b1r/1Q2pppp/2p1k3/6B1/4N1b1/3r1P2/PPq1NK1P/2R5 b - - 2 23"]
+[SetUp "1"]
+
+23... Rxf3+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/353cf55f-6364-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.13"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "3Q1b1r/3n1kp1/4b3/4P3/8/6P1/PP4PP/3R2K1 b - - 6 28"]
+[SetUp "1"]
+
+28... Bc5+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/75182746-c94b-11ec-b84c-78ac4409ff3c"]
+[Date "2022.05.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, blitz"]
+[Result "*"]
+[FEN "rnb1k2r/p6p/1pp1p1pb/4qp2/1P2nN2/P1PB1PP1/7P/R1BQK1NR b KQkq - 0 12"]
+[SetUp "1"]
+
+12... Nxc3+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/67c3d36f-39c6-11f0-a62a-6cfe544c0428"]
+[Date "2025.05.26"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "q2kn3/1r2bQ1p/p1n1p3/3p1b2/2PP1B2/1P2PP2/P5PP/2KR1BNR b - - 0 17"]
+[SetUp "1"]
+
+17... Ba3+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/e23ca8c0-cfbc-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, blitz"]
+[Result "*"]
+[FEN "r1b2rk1/pp3pp1/2pp3p/4RBq1/2P1P3/1P1P2P1/1P1Q1P1P/4K2R w K - 2 14"]
+[SetUp "1"]
+
+14. Bh7+ Kxh7 15. Rxg5 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/a161491d-c3e4-11ec-b2d5-78ac4409ff3c"]
+[Date "2022.04.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 36, blitz"]
+[Result "*"]
+[FEN "1Q6/p1p1k1pp/8/6P1/2nKP3/8/r6b/5R2 b - - 2 36"]
+[SetUp "1"]
+
+36... c5+ 37. Kxc4 Bxb8 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/adcc0767-8e63-11ee-9a93-073a6d01000f"]
+[Date "2023.11.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r2qr1k1/p2bbppp/5B2/2p5/7Q/2NB4/PP3PPP/R3K1NR b KQ - 0 14"]
+[SetUp "1"]
+
+14... Bxf6+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/7079b770-53bb-11f0-9493-59c71301000f"]
+[Date "2025.06.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "2kr1b1r/pp3q1p/3p2p1/2pN4/2Q1P3/5n2/PPP2P1P/R1B2K1R w - - 0 16"]
+[SetUp "1"]
+
+16. Nb6+ axb6 17. Qxf7 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/79dbfaf9-c6b3-11ef-9e6b-e5916601000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r4k1r/pp1n1p2/7p/2b3qN/5p2/3P3Q/PPP1B1PP/2KR3R b - - 1 15"]
+[SetUp "1"]
+
+15... f3+ 16. Kb1 fxe2 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/e9a875f2-c666-11ef-9e6b-e5916601000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qk2r/pp1n1ppp/2pbpn2/3pNb2/3P1B2/1PN1P3/P1P2PPP/R2QKB1R w KQkq - 1 8"]
+[SetUp "1"]
+
+8. Nxf7 Kxf7 9. Bxd6 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/87a69764-9d24-11ef-86a0-4cb4d801000f"]
+[Date "2024.11.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/p6p/2p1pnp1/1p6/5B2/2P2B1Q/PPP2PPP/R3K1NR b KQkq - 2 11"]
+[SetUp "1"]
+
+11... e5 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/73c2ebd8-7278-11ee-8514-9aa31901000f"]
+[Date "2023.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "Nn4nr/pp1k2pp/2p5/1B2pPB1/1q1b2Q1/2P5/PP3PPP/R3K2R b KQ - 0 14"]
+[SetUp "1"]
+
+14... Bxc3+ 15. bxc3 Qxg4 16. Rd1+ Qxd1+ 17. Kxd1 cxb5 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/a207eb8f-a3ed-11f0-93fb-4635dc01000f"]
+[Date "2025.10.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "rnbqk1nr/ppp3pp/4p3/4P3/2BP3b/2N2Np1/PPP4P/R1BQK2R b KQkq - 1 9"]
+[SetUp "1"]
+
+9... g2+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/6e8debb0-b524-11f0-b305-a0369feff220"]
+[Date "2025.10.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "3k3r/1p5b/8/1pp1p1P1/8/3P4/6P1/1K3B1R b - - 0 27"]
+[SetUp "1"]
+
+27... Bxd3+ 28. Bxd3 Rxh1+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/5bf508c9-eb9e-11ef-8f73-39f66c01000f"]
+[Date "2025.02.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r2qk2r/ppp2ppp/2n1Bn2/bN6/Q3p3/2p1B3/PP2NPPP/R3K2R b KQkq - 1 12"]
+[SetUp "1"]
+
+12... cxb2+ *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/71301394-c667-11ec-b2d5-78ac4409ff3c"]
+[Date "2022.04.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/ppppqppp/8/8/3Pn3/6PN/PP3P1P/RNBQKB1R b KQkq - 2 6"]
+[SetUp "1"]
+
+6... Nc3+ 7. Qe2 Nxe2 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/3a64a656-d83a-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, blitz"]
+[Result "*"]
+[FEN "r2qkb1r/p1pbp1p1/2n2P2/2N2n1p/Q1p2P2/5N2/PP4PP/R3KB1R b KQkq - 0 14"]
+[SetUp "1"]
+
+14... exf6 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/4b346aec-6449-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "2r2rk1/pp1bppbp/2np1np1/q7/2Q1PN2/1PN3P1/PBP2PBP/2KR3R b - - 6 12"]
+[SetUp "1"]
+
+12... Nb4 *
+
+[Event "Discovered attack"]
+[Site "https://www.chess.com/game/live/a9f22a99-04e0-11ef-a262-7a436f01000f"]
+[Date "2024.04.27"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/ppp2ppp/2n2n2/3qN3/8/8/PPPPQPPP/RNB1KB1R w KQkq - 2 6"]
+[SetUp "1"]
+
+6. Nxc6+ Be6 7. Ne5 *

@@ -1,0 +1,203 @@
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/87ffe5c5-e6f0-11f1-ac9d-eac64901000f"]
+[Date "2026.11.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, blitz"]
+[Result "*"]
+[FEN "3r1b1r/pp4pp/4p3/3k4/2R5/1P3N2/P3KPPP/8 w - - 0 22"]
+[SetUp "1"]
+
+22. Rd4+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/87ffe5c5-e6f0-11f1-ac9d-eac64901000f"]
+[Date "2026.11.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, blitz"]
+[Result "*"]
+[FEN "3r1b1r/pp2p1pp/8/3k4/2R5/5N2/PP2KPPP/8 w - - 5 21"]
+[SetUp "1"]
+
+21. Rd4+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/417227f4-2716-11f1-b5fb-2c299f01000f"]
+[Date "2026.03.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 39, rapid"]
+[Result "*"]
+[FEN "4rkn1/pp3p2/8/2pq1P2/6Q1/6P1/P3RK1P/8 w - - 7 39"]
+[SetUp "1"]
+
+39. Rxe8+ Kxe8 40. Qxg8+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/fc6c78f1-e290-11ef-8b38-d00abe01000f"]
+[Date "2025.02.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "r5k1/p4ppp/1p2p3/2p5/PPQ3P1/3B1b1P/1q2RP2/4KR2 b - - 5 27"]
+[SetUp "1"]
+
+27... Qa1+ 28. Kd2 Qxf1 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/eab3ee02-8865-11f0-8385-93dc4f01000f"]
+[Date "2025.09.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rnb1k2r/p1pp1ppp/1p3b1n/8/2BPP1P1/2P2Q2/PP3P1q/RNB1K1R1 w Qkq - 0 11"]
+[SetUp "1"]
+
+11. Rh1 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/1fb5c065-7340-11ee-8514-9aa31901000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/pp4pp/2p5/Q2np1q1/8/2PB2B1/PP3PPP/RN2K2R b KQkq - 0 14"]
+[SetUp "1"]
+
+14... Qc1+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/1fb5c065-7340-11ee-8514-9aa31901000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r1b2rk1/pp4pp/2p5/Q2np1q1/2B5/2P3B1/PP3PPP/RN2K2R b KQ - 2 15"]
+[SetUp "1"]
+
+15... Qc1+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/408761e5-5e8c-11ed-843a-78ac4409ff3c"]
+[Date "2022.11.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r1b2b1r/pp4pp/1k1p4/q1p3B1/4Q3/8/PnP2P1P/R4RK1 w - - 5 18"]
+[SetUp "1"]
+
+18. Bd8+ Ka6 19. Bxa5 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/a404670b-8176-11ee-927c-81933601000f"]
+[Date "2023.11.12"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/ppp1pppp/2n2n2/3p1b2/5PP1/4PQ2/PPPPN2P/RNB1KB1R b KQkq - 0 5"]
+[SetUp "1"]
+
+5... Be4 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/e4eec5b1-c5f4-11ef-8893-df8f3801000f"]
+[Date "2024.12.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 39, rapid"]
+[Result "*"]
+[FEN "8/8/2qP4/p2k2P1/5Q2/8/r6P/3K4 w - - 0 39"]
+[SetUp "1"]
+
+39. Qf7+ Kxd6 40. Qxa2 Qh1+ 41. Kc2 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/e4eec5b1-c5f4-11ef-8893-df8f3801000f"]
+[Date "2024.12.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "8/8/2qP2P1/3k4/p4Q2/8/r6P/3K4 w - - 0 40"]
+[SetUp "1"]
+
+40. Qf7+ Kxd6 41. Qxa2 Qh1+ 42. Kc2 Qxh2+ 43. Kb1 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/3b4a8c57-399b-11ef-bab0-f2ebd901000f"]
+[Date "2024.07.04"]
+[Round "?"]
+[White "White to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "rn5r/pp1q1p1p/3b3Q/1p2k1B1/8/7P/PPP5/2K2R1b w - - 3 27"]
+[SetUp "1"]
+
+27. Bf4+ Kd5 28. Rd1+ Kc4 29. Bxd6 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/c92c9962-c8bd-11ec-b84c-78ac4409ff3c"]
+[Date "2022.04.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 31, blitz"]
+[Result "*"]
+[FEN "8/k7/1p6/1P2N2p/3r1pp1/5P2/2P3PP/5K1R b - - 0 31"]
+[SetUp "1"]
+
+31... Rd1+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/575f76df-03a3-11ed-9be9-78ac4409ff3c"]
+[Date "2022.07.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "8/N1r4p/n3r2B/4k3/1P6/1K3R2/P5PP/8 w - - 1 33"]
+[SetUp "1"]
+
+33. Bf4+ *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/f2444287-ecb8-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 50, rapid"]
+[Result "*"]
+[FEN "8/8/5KNk/3N4/3n4/4r3/8/8 b - - 15 50"]
+[SetUp "1"]
+
+50... Re6+ 51. Kf7 Rxg6 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/a550f852-dc0f-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/ppp1n1pp/1bn2p2/1N1p1b2/1P1P1NP1/4PQ2/P4P1P/R1B1KB1R b KQ - 0 13"]
+[SetUp "1"]
+
+13... Be4 *
+
+[Event "Skewer"]
+[Site "https://www.chess.com/game/live/2ff75772-e9a4-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "r1k5/p2q3p/1p6/3p2p1/6Q1/1P4P1/P1P4P/2K1R1Nb w - - 0 26"]
+[SetUp "1"]
+
+26. Re8+ Kc7 27. Qxd7+ Kxd7 28. Rxa8 *

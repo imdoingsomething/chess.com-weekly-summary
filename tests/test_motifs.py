@@ -15,6 +15,7 @@ CASES = [
     ("Skewer", "8/4k2q/8/8/8/8/8/R5K1 w - - 0 1", "a1a7 e7f6 a7h7", None),
     ("Pin", "4k3/8/4q3/8/8/8/5K2/R7 w - - 0 1", "a1e1 e6e1 f2e1", None),
     ("Discovered attack", "3qk3/8/8/8/3N4/8/8/3R2K1 w - - 0 1", "d4c6 e8f7 d1d8", None),
+    ("Capturing a more valuable piece", "4k3/8/5p2/6q1/7P/8/8/4K3 w - - 0 1", "h4g5 f6g5", None),
     (None, chess.STARTING_FEN, "e2e4 e7e5 g1f3", None),
 ]
 

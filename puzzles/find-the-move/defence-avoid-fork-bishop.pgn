@@ -1,0 +1,11 @@
+[Event "Defence - avoid Fork (bishop)"]
+[Site "https://www.chess.com/game/live/014f85aa-4960-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.11"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "2k5/p1p2Bpp/2p5/4R3/6r1/2NP2nK/PPP2bP1/8 b - - 1 21"]
+[SetUp "1"]
+
+21... Rf4 *

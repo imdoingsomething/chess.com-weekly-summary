@@ -1,0 +1,47 @@
+[Event "Defence - avoid Fork (knight)"]
+[Site "https://www.chess.com/game/live/fde47d2c-8eec-11ee-aef8-4a4b4a01000f"]
+[Date "2023.11.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "r3k2r/1p3ppp/2pp4/1P1PpN2/2q5/4B1KP/p2R4/Q7 b kq - 1 28"]
+[SetUp "1"]
+
+28... O-O *
+
+[Event "Defence - avoid Fork (knight)"]
+[Site "https://www.chess.com/game/live/fde47d2c-8eec-11ee-aef8-4a4b4a01000f"]
+[Date "2023.11.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "r3k2r/1p3ppp/2pp4/1P1PpN2/2q5/p3B1KP/3R4/6Q1 b kq - 0 27"]
+[SetUp "1"]
+
+27... O-O 28. Kh2 g6 29. Ne7+ Kg7 30. Qg5 Qe4 *
+
+[Event "Defence - avoid Fork (knight)"]
+[Site "https://www.chess.com/game/live/2cf839d7-0150-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 16, blitz"]
+[Result "*"]
+[FEN "rnb2k1N/pp4p1/2p1p1B1/b2p4/3P1Bn1/2P1P3/6qP/2QK3R w - - 2 16"]
+[SetUp "1"]
+
+16. Qa3+ Kg8 17. Bf7+ Kh7 18. Bg6+ Kg8 19. Bf7+ *
+
+[Event "Defence - avoid Fork (knight)"]
+[Site "https://www.chess.com/game/live/edcbc301-6384-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pppq1ppp/3p4/4p1B1/2BnP3/5Q2/PPP2PPP/RN2K1NR w KQkq - 0 7"]
+[SetUp "1"]
+
+7. Qd1 *

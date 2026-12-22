@@ -1,0 +1,107 @@
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/67317495-30ee-11f1-86e6-08a4af01000f"]
+[Date "2026.04.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "4r2k/p5pp/2QB4/1p3p2/3P4/2Pp2P1/P3qP1P/5RK1 b - - 3 23"]
+[SetUp "1"]
+
+23... d2 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/acab2fec-6977-11f0-9493-59c71301000f"]
+[Date "2025.07.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "r5k1/4R3/5RP1/3p4/8/p4P2/8/1rBK4 b - - 0 33"]
+[SetUp "1"]
+
+33... a2 34. Re8+ Rxe8 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/87a69764-9d24-11ef-86a0-4cb4d801000f"]
+[Date "2024.11.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 33, rapid"]
+[Result "*"]
+[FEN "1r6/p2R2k1/5bp1/2p1Q3/2P5/6P1/qp5P/6K1 b - - 4 33"]
+[SetUp "1"]
+
+33... Kh6 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/1b30adbd-dce1-11ec-9e8e-78ac4409ff3c"]
+[Date "2022.05.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 39, rapid"]
+[Result "*"]
+[FEN "8/8/2p2p2/pp3k2/1P5p/5P2/6K1/8 w - - 0 40"]
+[SetUp "1"]
+
+40. bxa5 b4 41. a6 b3 42. a7 b2 43. a8=Q *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/f5d3c5dd-dd30-11ef-abcb-5870d201000f"]
+[Date "2025.01.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 47, rapid"]
+[Result "*"]
+[FEN "5r2/7P/4B3/1p4K1/8/P7/1k6/8 w - - 2 48"]
+[SetUp "1"]
+
+48. Bg8 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/f5d3c5dd-dd30-11ef-abcb-5870d201000f"]
+[Date "2025.01.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 48, rapid"]
+[Result "*"]
+[FEN "5r2/7P/4B1K1/1p6/8/k7/8/8 w - - 0 49"]
+[SetUp "1"]
+
+49. Bg8 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/f5d3c5dd-dd30-11ef-abcb-5870d201000f"]
+[Date "2025.01.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 49, rapid"]
+[Result "*"]
+[FEN "4r3/6KP/4B3/1p6/8/k7/8/8 w - - 2 50"]
+[SetUp "1"]
+
+50. Bg8 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/50d44adc-579c-11f0-a413-6cfe544c0428"]
+[Date "2025.07.02"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 55, rapid"]
+[Result "*"]
+[FEN "8/5k2/3K4/1P6/8/8/3pnn2/R7 b - - 0 55"]
+[SetUp "1"]
+
+55... Nc1 *
+
+[Event "Promotion"]
+[Site "https://www.chess.com/game/live/304ae92b-4d3e-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 41, rapid"]
+[Result "*"]
+[FEN "Q7/7p/8/8/2n3P1/8/4p3/1k4K1 b - - 0 41"]
+[SetUp "1"]
+
+41... e1=Q+ *

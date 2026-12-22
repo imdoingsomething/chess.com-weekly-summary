@@ -111,6 +111,8 @@ def classify(board, pv, score):
         return "Promotion"
     if captured and captured != chess.PAWN and not board.attackers(not color, first.to_square):
         return "Hanging piece"
+    if captured and VALUE[captured] > VALUE[mover] + 1:
+        return "Capturing a more valuable piece"
 
     value = VALUE[mover]
     targets = [s for s in after.attacks(to)
@@ -127,15 +129,22 @@ def classify(board, pv, score):
             continue
         for t in after.attacks(sq) - board.attacks(sq):
             if (after.color_at(t) == (not color)
+                    and (t in later_captures or after.piece_type_at(t) == chess.KING)
                     and is_target(after, t, VALUE[after.piece_type_at(sq)], color)):
                 return "Discovered attack"
 
     if mover in SLIDERS:
+        slider_sq = to
         for front, behind in line_pair(after, to, color):
             f, b = VALUE[after.piece_type_at(front)], VALUE[after.piece_type_at(behind)]
+            used = (front in later_captures or behind in later_captures    # or it must sell itself
+                    or (len(moves) > 1 and moves[1].from_square == front
+                        and moves[1].to_square == slider_sq))
+            if not used or after.piece_type_at(front) == chess.PAWN:
+                continue
             if b > f and b >= 5:
                 return "Pin"
-            if f > b >= 3:
+            if f > b >= 3 and behind in later_captures:
                 return "Skewer"
 
     if after.is_pinned(not color, to) or any(
@@ -162,8 +171,6 @@ def classify(board, pv, score):
         return "Promotion"
     if gain < 2:
         return "Winning a pawn"
-    if captured and len(moves) <= 2:
-        return "Winning capture / exchange"
     if after.is_check():
         return "Check-driven combination"
     return "Other multi-move tactic"

@@ -1,0 +1,11 @@
+[Event "Defence - avoid Mate in 3"]
+[Site "https://www.chess.com/game/live/08a98182-d5c3-11ef-a1d4-ee9aa101000f"]
+[Date "2025.01.18"]
+[Round "?"]
+[White "White to move"]
+[Black "move 34, rapid"]
+[Result "*"]
+[FEN "8/6p1/BQ5p/3k1p2/1p1PqP2/5K2/PP4PP/7R w - - 0 34"]
+[SetUp "1"]
+
+34. Kf2 *

@@ -1,0 +1,311 @@
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/9b1a522e-e516-11f0-9cfc-7c4ed201000f"]
+[Date "2025.12.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "N2QB2r/pp4kp/7q/n2P1b2/1b6/3R1P2/PPK2PPP/7R w - - 9 26"]
+[SetUp "1"]
+
+26. Qc7+ Kf6 27. Qf7+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/9541a5f6-de50-11ec-9e8e-78ac4409ff3c"]
+[Date "2022.05.28"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "2rr4/pp5p/4QNpk/4n3/5p2/6P1/PPPBNP1P/R3KB1R b KQ - 0 18"]
+[SetUp "1"]
+
+18... Nf3+ 19. Kd1 Rxd2+ 20. Kc1 Rdxc2+ 21. Kb1 Nd2# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/e4eec5b1-c5f4-11ef-8893-df8f3801000f"]
+[Date "2024.12.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 43, rapid"]
+[Result "*"]
+[FEN "4qQ2/3k2P1/8/8/p7/8/r6P/3K4 w - - 2 43"]
+[SetUp "1"]
+
+43. Qxe8+ Kxe8 44. g8=Q+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/2284ba41-be75-11f0-9b6d-dfb5ca01000f"]
+[Date "2025.11.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 44, rapid"]
+[Result "*"]
+[FEN "8/8/5Q2/7p/P1P3pk/1K6/1P3q2/8 b - - 1 44"]
+[SetUp "1"]
+
+44... Qxf6 *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/7520679f-5622-11f0-9740-f690a301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "3qr3/p1p2ppp/1k6/1N6/Pb4Q1/7P/5PP1/3R1KNR b - - 1 26"]
+[SetUp "1"]
+
+26... Qd3+ 27. Qe2 Rxe2 *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/4afcb217-0caf-11f0-86fc-5f149301000f"]
+[Date "2025.03.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "Q7/pppk3p/6p1/4p3/3qP3/3Pp2P/PP4P1/R3KBNR b KQ - 0 20"]
+[SetUp "1"]
+
+20... Qb4+ 21. Ke2 Qd2+ 22. Kf3 Qf2+ 23. Kg4 Qf4# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/42d1c39c-64a5-11f0-86e3-a0369feff220"]
+[Date "2025.07.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r3kr2/ppp4Q/2n3p1/1B2p3/Pb4b1/BPN1P1P1/2P2q1P/R1K3NR b q - 6 16"]
+[SetUp "1"]
+
+16... Qe1+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/02a76b4b-5221-11f0-91b1-f23cba01000f"]
+[Date "2025.06.26"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 31, rapid"]
+[Result "*"]
+[FEN "3r4/ppk1q2p/2p5/6p1/8/1B6/PP2QnPP/R3K2R b - - 3 31"]
+[SetUp "1"]
+
+31... Nd3+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/0daea837-7372-11ee-af41-70686e01000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 42, rapid"]
+[Result "*"]
+[FEN "8/3qk3/7Q/4K1pR/3PP3/2r5/8/8 b - - 6 42"]
+[SetUp "1"]
+
+42... Qc7+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/c394b2e3-1977-11f0-9b60-a9124701000f"]
+[Date "2025.04.14"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "4rNk1/ppp2pp1/8/4n2q/3p1Pb1/2PB2P1/PP1N1P2/R1Q2RK1 b - - 0 19"]
+[SetUp "1"]
+
+19... Nf3+ 20. Nxf3 Bxf3 21. Bh7+ Kxf8 22. cxd4 Qh1# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/daily/4307b94e-d76a-11ec-801c-5e7dc201000b"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 29, daily"]
+[Result "*"]
+[FEN "2kr4/p1P5/2r2pnn/2p1p3/1p5p/7P/PPP1N3/1K1R4 w - - 0 29"]
+[SetUp "1"]
+
+29. cxd8=Q+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/575f76df-03a3-11ed-9be9-78ac4409ff3c"]
+[Date "2022.07.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "r1b4r/p2p3p/n6B/3R4/1P2kN2/4b3/P4nPP/2K1R3 w - - 4 22"]
+[SetUp "1"]
+
+22. Rxe3+ Kxe3 23. Nh5+ Ke2 24. Ng3+ Ke1 25. Bd2# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/42d1c39c-64a5-11f0-86e3-a0369feff220"]
+[Date "2025.07.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "r3kr2/ppp4Q/2n3p1/1B2p3/Pb4b1/BPN1P1P1/1KP4P/R4qNR b q - 8 17"]
+[SetUp "1"]
+
+17... Bxc3+ 18. Kxc3 Qxa1+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/0f4b085f-683b-11f0-91b1-f23cba01000f"]
+[Date "2025.07.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r1bq3r/p1p2Q1p/1p1k4/4n3/2B5/8/P4PPP/R5K1 w - - 0 19"]
+[SetUp "1"]
+
+19. Qd5+ Ke7 20. Qxe5+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/cc8c05ca-80ad-11ee-927c-81933601000f"]
+[Date "2023.11.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "1r1k1r2/pp5R/3N2p1/2pB4/1nPb1P2/8/P5PP/3K4 w - - 1 25"]
+[SetUp "1"]
+
+25. Be6 Bg7 26. Rxg7 Rf7 27. Rxf7 g5 28. Rd7# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/5eeb8368-95eb-11ee-9a37-50ec3501000f"]
+[Date "2023.12.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, blitz"]
+[Result "*"]
+[FEN "1rq4r/1b1nnkNp/pp4p1/2p5/6Q1/3BB3/PPP2PPP/2K4R w - - 4 20"]
+[SetUp "1"]
+
+20. Qe6+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/575f76df-03a3-11ed-9be9-78ac4409ff3c"]
+[Date "2022.07.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "r6r/pb1p3p/n6B/3R4/1P2kN2/4b3/P1K2nPP/4R3 w - - 6 23"]
+[SetUp "1"]
+
+23. Rxe3+ Kxe3 24. Nh5+ Ke2 25. Ng3+ Ke1 26. Bd2# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/706e4f0a-70cc-11ed-99ed-78ac4409ff3c"]
+[Date "2022.11.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r1b1r3/p1pp2p1/1pn1P1kp/8/2BP4/2P1q1Pn/P1P4P/R2Q1R1K w - - 1 18"]
+[SetUp "1"]
+
+18. Bd3+ Kg5 19. Rf5+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/92c24141-123b-11f0-a0dd-ce543c01000f"]
+[Date "2025.04.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 30, rapid"]
+[Result "*"]
+[FEN "r1b5/p1p5/5R1p/rp1Pn3/1Pk3p1/P6P/2P3P1/2KR4 w - - 1 30"]
+[SetUp "1"]
+
+30. Kb2 Bf5 31. Rxf5 *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/787c7dc3-aeea-11f0-9d16-2ccca301000f"]
+[Date "2025.10.22"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "1k2r3/1P4pp/5p2/1N3n2/8/8/PP1r1PPP/R4K1R b - - 0 20"]
+[SetUp "1"]
+
+20... Ree2 *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/87a69764-9d24-11ef-86a0-4cb4d801000f"]
+[Date "2024.11.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 32, rapid"]
+[Result "*"]
+[FEN "1r6/p3b1k1/6p1/2p5/2P1Q3/6P1/qp5P/3R2K1 w - - 1 32"]
+[SetUp "1"]
+
+32. Qxe7+ Kg8 33. Qe6+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/47e8ba46-c6b1-11ef-b973-48580f01000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 72, rapid"]
+[Result "*"]
+[FEN "1R6/2PK4/8/1q4kp/8/8/8/8 w - - 18 72"]
+[SetUp "1"]
+
+72. Rxb5+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/a2f2d3b9-e4bc-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r3kb1r/ppp2ppp/8/4p1B1/2BqN1Q1/7N/PP4PP/n4K1R w kq - 2 12"]
+[SetUp "1"]
+
+12. Bxf7+ Kxf7 13. Qf5+ Ke8 14. Qe6+ Be7 15. Qxe7# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/fff309cf-b1da-11f0-b305-a0369feff220"]
+[Date "2025.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "rn4k1/p1Q2pbp/b2N2p1/3P2B1/4r3/5N2/PPP3qP/2KR4 w - - 0 20"]
+[SetUp "1"]
+
+20. Qxf7+ *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/fff309cf-b1da-11f0-b305-a0369feff220"]
+[Date "2025.10.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 30, rapid"]
+[Result "*"]
+[FEN "4Nk2/p4p1p/3b2p1/6B1/1n6/1P6/PKP1R2P/7q w - - 2 30"]
+[SetUp "1"]
+
+30. Bh6+ Kg8 31. Nf6+ Kh8 32. Re8+ Bf8 33. Rxf8# *
+
+[Event "Long forced mate"]
+[Site "https://www.chess.com/game/live/26106ebd-6685-11f0-86e3-a0369feff220"]
+[Date "2025.07.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "2b2k1r/2Bnb3/6Qp/p4pp1/3Pn3/5N2/PP3qPP/R2K1B1R w - - 2 23"]
+[SetUp "1"]
+
+23. Bc4 Qd2+ 24. Nxd2 *

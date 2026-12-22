@@ -229,7 +229,7 @@ def build_stats(games, moves, recent_from):
     for side in ("White", "Black"):
         groups = collections.defaultdict(list)
         for g in games:
-            if g["color"] == side:
+            if g["color"] == side and g["plies"] >= 2:
                 groups[g["opening"]].append(g)
         rows = []
         for name, v in sorted(groups.items(), key=lambda kv: -len(kv[1]))[:12]:
@@ -272,6 +272,17 @@ def puzzle(fen, solution, theme, m, comment):
     return str(game)
 
 
+def finish_mate(fen, solution, line):
+    """A mate puzzle must end in mate, even if later moves had alternatives."""
+    board = chess.Board(fen)
+    mating = board.turn == (line["score"][1] > 0) if line["score"][0] == "mate" else False
+    if not mating or len(line["pv"]) > 2 * 4:
+        return solution
+    for uci in line["pv"]:
+        board.push_uci(uci)
+    return line["pv"] if board.is_checkmate() else solution
+
+
 def slug(text):
     return re.sub(r"[^a-z0-9]+", "-", text.lower()).strip("-")
 
@@ -301,6 +312,7 @@ def build_puzzles(moves, recent_from):
             seen.add(epd)
             theme = m["missed"] or f"Defence - avoid {m['allowed']}"
             note = f"You played {m['san']}."
+            m["solution"] = finish_mate(m["fen"], m["solution"], m["best_line"])
             find[theme].append((m, puzzle(m["fen"], m["solution"], theme, m, note)))
         row = p3.get(m["key"])
         if row and row["solution"] and m["allowed"]:
@@ -308,8 +320,9 @@ def build_puzzles(moves, recent_from):
             if board.epd() not in seen:
                 seen.add(board.epd())
                 note = f"This followed your move {m['san']}. Find the punishment."
+                line = finish_mate(board.fen(), row["solution"], row["lines"][0])
                 punish[m["allowed"]].append(
-                    (m, puzzle(board.fen(), row["solution"], m["allowed"], m, note)))
+                    (m, puzzle(board.fen(), line, m["allowed"], m, note)))
 
     out = ROOT / "puzzles"
     shutil.rmtree(out, ignore_errors=True)
@@ -325,6 +338,25 @@ def build_puzzles(moves, recent_from):
     (out / "start-here.pgn").write_text("\n\n".join(starter) + "\n")
     return {"find-the-move": {k: len(v) for k, v in find.items()},
             "spot-the-threat": {k: len(v) for k, v in punish.items()}}
+
+
+def build_repeats(moves, recent_from, min_times=3):
+    """Positions where you have gone wrong again and again, with the engine's move."""
+    groups = collections.defaultdict(list)
+    for m in moves:
+        if m["drop"] >= MISTAKE:
+            groups[(chess.Board(m["fen"]).epd(), m["san"])].append(m)
+    chapters = []
+    ranked = sorted(groups.values(), reverse=True, key=lambda v: (
+        sum(m["game"]["date"] >= recent_from for m in v), len(v)))
+    for v in ranked:
+        if len(v) >= min_times:
+            m = v[-1]
+            note = f"You have played {m['san']} here {len(v)} times."
+            line = m["best_line"]["pv"][:3]
+            chapters.append(puzzle(m["fen"], line, "Repeated mistake", m, note))
+    (ROOT / "puzzles" / "repeated-mistakes.pgn").write_text("\n\n".join(chapters[:CHAPTERS]) + "\n")
+    return len(chapters)
 
 
 def main():
@@ -346,6 +378,7 @@ def main():
                             m["phase"], m["fen"], m["san"], m["best"], round(m["drop"], 1),
                             m["missed"], m["allowed"], m["clock"]])
     print(json.dumps(build_puzzles(moves, recent_from), indent=1))
+    print("repeated-mistake positions:", build_repeats(moves, recent_from))
 
 
 if __name__ == "__main__":

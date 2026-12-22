@@ -1,0 +1,59 @@
+[Event "Defence - avoid Skewer"]
+[Site "https://www.chess.com/game/live/f1865481-725e-11f0-ae18-a0369feff220"]
+[Date "2025.08.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "1n1q1rk1/3bnppp/1pp5/r1P1Q3/8/3BP3/PP3PPP/R1B1K1NR w KQ - 6 13"]
+[SetUp "1"]
+
+13. b4 *
+
+[Event "Defence - avoid Skewer"]
+[Site "https://www.chess.com/game/live/304ae92b-4d3e-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 50, rapid"]
+[Result "*"]
+[FEN "8/7Q/5K2/6P1/3q4/5n2/8/2k5 w - - 5 50"]
+[SetUp "1"]
+
+50. Kg6 *
+
+[Event "Defence - avoid Skewer"]
+[Site "https://www.chess.com/game/live/47e8ba46-c6b1-11ef-b973-48580f01000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 60, rapid"]
+[Result "*"]
+[FEN "2Q5/R1P1K1kp/8/6q1/8/8/8/8 w - - 13 60"]
+[SetUp "1"]
+
+60. Kd6 *
+
+[Event "Defence - avoid Skewer"]
+[Site "https://www.chess.com/game/live/304ae92b-4d3e-11ed-bce6-78ac4409ff3c"]
+[Date "2022.10.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 43, rapid"]
+[Result "*"]
+[FEN "Q7/7p/8/8/6P1/4n3/6K1/1k2q3 w - - 2 43"]
+[SetUp "1"]
+
+43. Kh3 *
+
+[Event "Defence - avoid Skewer"]
+[Site "https://www.chess.com/game/live/f1458217-2f87-11f0-97da-20baf501000f"]
+[Date "2025.05.12"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/p2n1ppp/2pbpn2/1p1p1b2/B2P1B2/2N1PQ1N/PPP2PPP/2KR3R w - - 0 10"]
+[SetUp "1"]
+
+10. Bxd6 *

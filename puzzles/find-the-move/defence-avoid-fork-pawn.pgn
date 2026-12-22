@@ -1,0 +1,23 @@
+[Event "Defence - avoid Fork (pawn)"]
+[Site "https://www.chess.com/game/live/befd412c-da12-11f0-9c15-a651e501000f"]
+[Date "2025.12.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, blitz"]
+[Result "*"]
+[FEN "rn1qk2r/pp3ppp/2pb1n2/3pp1Nb/5P2/1P2P1Q1/PBPP2PP/RN2KB1R b KQkq - 0 8"]
+[SetUp "1"]
+
+8... exf4 *
+
+[Event "Defence - avoid Fork (pawn)"]
+[Site "https://www.chess.com/game/live/19854053-418e-11f0-bb81-5d933701000f"]
+[Date "2025.06.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/pp3ppp/2P5/1Qb1q3/3p4/8/PP1PBPPP/RNB1K2R b KQkq - 1 10"]
+[SetUp "1"]
+
+10... b6 *

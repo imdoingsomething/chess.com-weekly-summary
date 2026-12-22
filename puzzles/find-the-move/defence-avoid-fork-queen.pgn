@@ -1,0 +1,83 @@
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/224a323d-02d9-11ed-9220-78ac4409ff3c"]
+[Date "2022.07.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, blitz"]
+[Result "*"]
+[FEN "r1bqkb1r/pp1n1p1p/3p2p1/1B1np1NQ/8/8/PPP2PPP/RNB1K2R w KQkq - 0 9"]
+[SetUp "1"]
+
+9. Qf3 *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/2676f382-a58f-11ee-a234-68684601000f"]
+[Date "2023.12.28"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r3k1nr/ppp2p2/3p2pp/3Pp1bQ/2PqP1B1/8/PPK3PP/RNB2R2 w kq - 0 14"]
+[SetUp "1"]
+
+14. Bd7+ Kxd7 15. Rxf7+ *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/d5a9ebad-ee50-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnbqkbnr/pp2p1pp/8/2p2p2/4B3/5N2/PPPP1PPP/RNBQK2R w KQkq - 0 5"]
+[SetUp "1"]
+
+5. Bd3 *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/a065c307-cfd5-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, blitz"]
+[Result "*"]
+[FEN "rnb1kb1r/ppp1qppp/5n2/3p4/2BP4/2N5/PPP2PPP/R1BQK1NR w KQkq - 0 6"]
+[SetUp "1"]
+
+6. Be2 *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/ee3b324c-4add-11f0-bc60-22941001000f"]
+[Date "2025.06.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qk1nr/pp4pp/2np1p2/3ppbB1/3P4/4PN2/PPP2PPP/R2QKB1R w KQkq - 0 9"]
+[SetUp "1"]
+
+9. Bh4 *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/75182746-c94b-11ec-b84c-78ac4409ff3c"]
+[Date "2022.05.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, blitz"]
+[Result "*"]
+[FEN "rn3rk1/p6p/B1p1p1pb/1p2qp2/QP2nN2/P1P2PP1/7P/R1B1K1NR w KQ - 0 15"]
+[SetUp "1"]
+
+15. Qc2 *
+
+[Event "Defence - avoid Fork (queen)"]
+[Site "https://www.chess.com/game/live/0b874942-6dce-11ee-af41-70686e01000f"]
+[Date "2023.10.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rn1qkb1r/ppp1pppp/8/8/1n1PP1b1/5N1P/PP3PP1/RNBQKB1R b KQkq - 0 6"]
+[SetUp "1"]
+
+6... Bxf3 *

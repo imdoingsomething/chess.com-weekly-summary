@@ -1,0 +1,11 @@
+[Event "Defence - avoid Back-rank mate"]
+[Site "https://www.chess.com/game/live/a4553f64-4655-11f0-a5d9-a10d9f01000f"]
+[Date "2025.06.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "3r1r1k/p6p/2p3p1/4p1P1/2Q3R1/2P1q3/PP1R4/2K5 w - - 2 28"]
+[SetUp "1"]
+
+28. Qe2 Rf1+ 29. Qxf1 Qxd2+ 30. Kb1 *

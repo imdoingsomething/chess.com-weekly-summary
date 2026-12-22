@@ -1,0 +1,659 @@
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/d7a2cfa5-879a-11f0-a02e-a0369feff220"]
+[Date "2025.09.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/ppp3pp/3p1p2/3P4/8/8/P2N1PPP/2R2RK1 w kq - 0 18"]
+[SetUp "1"]
+
+18. Rxc7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/a2b434df-9228-11ee-a446-b940fe01000f"]
+[Date "2023.12.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r3qrk1/ppp2ppp/3p1P2/3P1bB1/3b4/6Q1/PpP1BPPP/1R2K2R w K - 6 14"]
+[SetUp "1"]
+
+14. fxg7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/5257ab12-922b-11ee-bbb8-42a1f801000f"]
+[Date "2023.12.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, blitz"]
+[Result "*"]
+[FEN "rnbqk2r/pppp1ppp/5n2/2b1p3/4PP2/2N5/PPPP2PP/R1BQKBNR w KQkq - 1 4"]
+[SetUp "1"]
+
+4. fxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/55086542-31f4-11f0-a498-7f4a6d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r1b2k1r/1p3pp1/2p4p/p2pPp2/6n1/2PB1N2/PP3PPP/2KRR3 b - - 1 18"]
+[SetUp "1"]
+
+18... Nxf2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/9d6c3be6-da20-11f0-9c15-a651e501000f"]
+[Date "2025.12.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/ppp2ppp/2n1p3/4P3/2BPn3/2P2N2/P4PPP/R1BQ1RK1 b kq - 2 9"]
+[SetUp "1"]
+
+9... Nxc3 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/3c364d4d-d74d-11ef-85b7-21e29d01000f"]
+[Date "2025.01.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 32, rapid"]
+[Result "*"]
+[FEN "q5k1/5p2/2p2n2/P1Pp3p/3Pp1PP/1r2P1P1/4Q3/R2K3R b - - 0 32"]
+[SetUp "1"]
+
+32... Qb8 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/b9b075ec-d80c-11ed-b3f4-6cfe544c0428"]
+[Date "2023.04.11"]
+[Round "?"]
+[White "White to move"]
+[Black "move 43, rapid"]
+[Result "*"]
+[FEN "3R4/p4pk1/4b3/P5pp/K6R/1r6/8/8 w - - 0 44"]
+[SetUp "1"]
+
+44. Rxh5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/9e17090e-62a9-11f0-9493-59c71301000f"]
+[Date "2025.07.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/pp3ppp/8/n1Ppp2b/8/1QP2P2/PP1NP1PP/RNB1KB1R w KQkq - 3 8"]
+[SetUp "1"]
+
+8. Qb5+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/9b5a2f70-9dbe-11ee-8ddf-8cb01a01000f"]
+[Date "2023.12.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/ppp2ppp/2n1pn2/2Pp4/3P1B2/8/PPQ1PPPP/RN2KBNR b KQkq - 4 5"]
+[SetUp "1"]
+
+5... Nxd4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/6ecd0585-44db-11ed-99dd-78ac4409ff3c"]
+[Date "2022.10.05"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/ppp2ppp/5q2/2bpN3/3nPP2/2NP4/PPP3PP/R1BQKB1R w KQkq - 3 7"]
+[SetUp "1"]
+
+7. Nxd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/2c7fe516-e63f-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.07"]
+[Round "?"]
+[White "White to move"]
+[Black "move 26, bullet"]
+[Result "*"]
+[FEN "4k3/p2n2p1/1p4p1/2r1P3/3p1P1P/1P2P3/3K2P1/7R w - - 0 27"]
+[SetUp "1"]
+
+27. exd4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/b3d45f1d-71ab-11ee-af41-70686e01000f"]
+[Date "2023.10.23"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rn1qk1nr/ppp1ppbp/3p2p1/7b/4PP2/2N2N1P/PPPP2P1/R1BQKB1R w KQkq - 1 6"]
+[SetUp "1"]
+
+6. g4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/f6494608-7681-11ee-af41-70686e01000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/pppp2pp/4p3/4Np2/4n3/8/PPPPQPPP/RNB1KB1R w KQkq - 0 5"]
+[SetUp "1"]
+
+5. Qh5+ g6 6. Nxg6 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/e65729d0-6387-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/2p1n3/p1pp3p/4p1p1/4P3/2N1BN2/PPP2PPP/R2Q1RK1 w kq - 0 11"]
+[SetUp "1"]
+
+11. Nxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/26106ebd-6685-11f0-86e3-a0369feff220"]
+[Date "2025.07.21"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 20, rapid"]
+[Result "*"]
+[FEN "2b1k2r/2Bnb1p1/4Q2p/p4p2/3Pn2q/5N2/PP2KPPP/R4B1R b k - 2 20"]
+[SetUp "1"]
+
+20... Qxf2+ 21. Kd1 Qxb2 22. Qg6+ Kf8 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/50ac05e9-e110-11ec-9e8e-78ac4409ff3c"]
+[Date "2022.05.31"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/p1ppppbp/1pn2np1/8/2BPPP2/7N/PPP3PP/RNBQK2R b KQkq - 0 6"]
+[SetUp "1"]
+
+6... Nxe4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/f74325a3-da7e-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/ppp1pp2/2nq1np1/3pN1Bp/3P4/1BP5/PP3PPP/RN1QK2R b KQkq - 1 9"]
+[SetUp "1"]
+
+9... Nxe5 10. dxe5 Qxe5+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/3395b990-3299-11ef-9fbc-5d9a9a01000f"]
+[Date "2024.06.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rnbk1b1r/ppp4p/7p/3Qq3/3NP3/3P4/PPP2PPP/R3KB1R b KQ - 1 11"]
+[SetUp "1"]
+
+11... Qxd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/7de642d9-c8ed-11ed-923a-6cfe544c0428"]
+[Date "2023.03.22"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 44, rapid"]
+[Result "*"]
+[FEN "8/8/5k2/8/6rp/1PR5/2P3P1/1K6 b - - 4 44"]
+[SetUp "1"]
+
+44... Rxg2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/c0513d36-66b4-11ee-afe3-3a27d201000f"]
+[Date "2023.10.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 29, rapid"]
+[Result "*"]
+[FEN "2k2bQ1/p2nq1Bp/2p1P3/8/8/6P1/P4PKP/8 b - - 0 29"]
+[SetUp "1"]
+
+29... Qxg7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/6c203546-bca1-11ed-9170-6cfe544c0428"]
+[Date "2023.03.07"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, rapid"]
+[Result "*"]
+[FEN "r2q1rk1/ppp3pp/8/3P1n2/3n1PP1/7B/PP3P1P/R2QR1K1 b - - 0 16"]
+[SetUp "1"]
+
+16... Nh4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/8955d56f-ca7a-11f0-9508-a0369feff220"]
+[Date "2025.11.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rn1qkb1r/pp3ppp/2p1pn2/3p3b/4PP2/2NP1N1P/PPP3P1/R1BQKB1R w KQkq - 1 7"]
+[SetUp "1"]
+
+7. g4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/3ac19113-ae0c-11f0-9d16-2ccca301000f"]
+[Date "2025.10.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 8, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/ppp2ppp/2nb1p2/8/3PqB2/2PBP3/PP3PPP/R2QK1NR b KQkq - 2 8"]
+[SetUp "1"]
+
+8... Qxg2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/13657bbc-5dcd-11ed-843a-78ac4409ff3c"]
+[Date "2022.11.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1bk1bnr/p5p1/2P2q2/3pp1p1/8/8/PPP2PPP/RNBQK2R w KQ - 0 12"]
+[SetUp "1"]
+
+12. Qxd5+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/0fc13753-7dd9-11ee-9471-392b9b01000f"]
+[Date "2023.11.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r3k2r/p2n1ppp/1pp2q2/b2p4/3P1P2/P1N5/1P2NP1P/R1B1KBR1 w Qkq - 1 14"]
+[SetUp "1"]
+
+14. b4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/31711e22-f14f-11ec-97d6-78ac4409ff3c"]
+[Date "2022.06.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "1rbk2nr/pp3ppp/1q6/b2pp3/8/2P1PPP1/PPQ4P/2KR1BNR w - - 0 15"]
+[SetUp "1"]
+
+15. Rxd5+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/3764b8be-8afa-11f0-a1ee-ccbbed01000f"]
+[Date "2025.09.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 43, rapid"]
+[Result "*"]
+[FEN "8/8/6k1/5p2/K1B5/p1q5/2N3PP/6NR w - - 2 44"]
+[SetUp "1"]
+
+44. Nxa3 Qc1 45. Be2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/42d1c39c-64a5-11f0-86e3-a0369feff220"]
+[Date "2025.07.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r1bqkr2/ppp3Qp/2n3p1/4pn2/Pb1p4/BPN1P1P1/2PP1P1P/R3KBNR w KQq - 2 11"]
+[SetUp "1"]
+
+11. Qxh7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/6faba218-472e-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rn1qkb1r/pp2pppp/2p2n2/3p3b/3P1P2/4PN1P/PPP3P1/RNBQKB1R w KQkq - 1 6"]
+[SetUp "1"]
+
+6. g4 Bg6 7. f5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/86f176f1-6720-11ee-8a5e-c9711301000f"]
+[Date "2023.10.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r1bqk2r/pppp2pp/n4p2/3P4/2B4B/2n2N2/P1Q2PPP/R3K2R b KQkq - 1 12"]
+[SetUp "1"]
+
+12... Qe7+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/76b683f7-56d9-11f0-9493-59c71301000f"]
+[Date "2025.07.02"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/pp2n1pp/nbp2p2/3p4/1qB1P3/1NNQ4/PPP2PPP/R1B2RK1 w kq - 0 12"]
+[SetUp "1"]
+
+12. exd5 Bf5 13. Qe2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/e215e2fc-8484-11f0-bee5-a0369feff220"]
+[Date "2025.08.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r1b2rk1/pp1pnppp/1qn5/2b1p3/2B1P3/2P2N2/PP1Q1PPP/RNB2RK1 w - - 3 10"]
+[SetUp "1"]
+
+10. b4 Nxb4 11. cxb4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/c582d03f-da18-11f0-ad0f-9ad39701000f"]
+[Date "2025.12.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qk2r/pppb1ppp/2n1pn2/1B6/3PP3/2Q2N2/PP3PPP/R1B1K2R b KQkq - 0 9"]
+[SetUp "1"]
+
+9... Nxe4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/5fe18b3e-c673-11ef-a3b8-d3148b01000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/pppp1ppp/5n2/4p3/1b1PP3/2N5/PPP2PPP/R1BQKBNR w KQkq - 3 4"]
+[SetUp "1"]
+
+4. dxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/eab3ee02-8865-11f0-8385-93dc4f01000f"]
+[Date "2025.09.03"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnb1k1nr/pppp1ppp/3b4/4N3/3P2Pq/2P1P3/PP3P1P/RNBQKB1R b KQkq - 0 6"]
+[SetUp "1"]
+
+6... Bxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/1ed93a5c-c50b-11f0-b942-8202fd01000f"]
+[Date "2025.11.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/ppp1bppp/4p3/3n2B1/3PP3/5N2/PP3PPP/RN1QKB1R b KQkq - 0 6"]
+[SetUp "1"]
+
+6... Bxg5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/4358d070-7671-11ee-8514-9aa31901000f"]
+[Date "2023.10.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "r2qkb1r/ppp2ppp/5n2/3pp1Bb/4P3/N1PP1PQP/PP4P1/n2K1BNR w kq - 0 11"]
+[SetUp "1"]
+
+11. Qxe5+ *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/976c177f-d080-11f0-bd90-7bfcd201000f"]
+[Date "2025.12.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 4, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/p2ppppp/1pn2n2/2p5/3PP3/2N2N2/PPP2PPP/R1BQKB1R w KQkq - 1 5"]
+[SetUp "1"]
+
+5. d5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/2f32c4e2-5780-11ed-8568-78ac4409ff3c"]
+[Date "2022.10.29"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/pp2pppp/2P2n2/n7/Q1p5/6P1/PP2PPBP/RNB1K1NR b KQkq - 0 7"]
+[SetUp "1"]
+
+7... Nxc6 8. Bxc6+ bxc6 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/88ef9eeb-c8ba-11ec-b84c-78ac4409ff3c"]
+[Date "2022.04.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "rnbqkb1r/ppp2ppp/5n2/3pp3/3P4/4PP2/PPP3PP/RNBQKBNR w KQkq - 0 4"]
+[SetUp "1"]
+
+4. dxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/6e8debb0-b524-11f0-b305-a0369feff220"]
+[Date "2025.10.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 26, rapid"]
+[Result "*"]
+[FEN "3k3r/1p5P/8/1pp1pb2/6P1/3P4/6P1/1K3B1R b - - 0 26"]
+[SetUp "1"]
+
+26... Rxh7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/356c4603-dc2d-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.25"]
+[Round "?"]
+[White "White to move"]
+[Black "move 52, rapid"]
+[Result "*"]
+[FEN "3k4/4R3/2pK4/2P5/8/8/2q5/8 w - - 17 53"]
+[SetUp "1"]
+
+53. Rd7+ Kc8 54. Rc7+ Kb8 55. Rxc6 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/d2e4f9fc-ffa9-11ec-9220-78ac4409ff3c"]
+[Date "2022.07.09"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "1rbq1rk1/2pnppbp/ppBp1np1/3PP1N1/5P2/2N1B3/PPP3PP/R2Q1RK1 b - - 0 12"]
+[SetUp "1"]
+
+12... dxe5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/9f151599-5a17-11ed-8568-78ac4409ff3c"]
+[Date "2022.11.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 9, rapid"]
+[Result "*"]
+[FEN "r2qk2r/ppp2ppp/2n1p3/3p1b2/3PnB2/2PBPN2/PP1NQbPP/R4RK1 w kq - 0 10"]
+[SetUp "1"]
+
+10. Rxf2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/5eeb8368-95eb-11ee-9a37-50ec3501000f"]
+[Date "2023.12.08"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, blitz"]
+[Result "*"]
+[FEN "r1bqk2r/p1pn1ppp/1p2pn2/1B1p4/1b1PP3/2N1BQ2/PPP2PPP/2KR2NR b kq - 5 7"]
+[SetUp "1"]
+
+7... Bxc3 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/0a72df05-0dd9-11f0-86fc-5f149301000f"]
+[Date "2025.03.31"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/pp3ppp/2p1pn2/3p4/B3P1q1/3P1NP1/PPP2P1P/RNBQK2R b KQkq - 2 7"]
+[SetUp "1"]
+
+7... dxe4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/25311a1f-b037-11f0-98f0-1f5aca01000f"]
+[Date "2025.10.23"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, blitz"]
+[Result "*"]
+[FEN "2r1kbnr/pp1qpppp/n7/2p5/3PP3/2Q2P2/PP2N1PP/RNB1K2R b KQk - 1 11"]
+[SetUp "1"]
+
+11... cxd4 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/e51c3e0f-c48d-11ee-b84b-a458cf01000f"]
+[Date "2024.02.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 3, rapid"]
+[Result "*"]
+[FEN "r1bqkbnr/ppp2ppp/2n5/3pp2Q/2B1P3/8/PPPP1PPP/RNB1K1NR w KQkq - 0 4"]
+[SetUp "1"]
+
+4. Bxd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/2f24f418-580f-11f0-a413-6cfe544c0428"]
+[Date "2025.07.03"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1b1kbnr/p3p1pp/1qN2p2/2pp4/4P3/5Q2/PPPP1PPP/RNB1K2R w KQkq - 1 8"]
+[SetUp "1"]
+
+8. exd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/44831a90-6405-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r1bqk1nr/ppp2pbp/2np4/6p1/3Pp2B/2P1PN2/PP3PPP/RN1QKB1R w KQkq - 0 8"]
+[SetUp "1"]
+
+8. Nxg5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/2f6310c8-c8b5-11ec-b84c-78ac4409ff3c"]
+[Date "2022.04.30"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, blitz"]
+[Result "*"]
+[FEN "r1b2k2/ppp4p/8/5N1n/2BP2n1/7P/PPP2bp1/RNB4K w - - 0 23"]
+[SetUp "1"]
+
+23. Kxg2 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/21eef224-9ae5-11ee-a837-6cfe544c0428"]
+[Date "2023.12.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r3kbnr/p1p2ppp/b1N2q2/3p4/4P3/8/PPPP1PPP/RNBQK2R w KQkq - 1 7"]
+[SetUp "1"]
+
+7. exd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/fc36295a-8024-11ee-8d49-ac8ae201000f"]
+[Date "2023.11.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 6, rapid"]
+[Result "*"]
+[FEN "r1bqkb1r/ppp2ppp/2n1pn2/3P2N1/2B1p3/8/PPP2PPP/RNBQK2R b KQkq - 0 6"]
+[SetUp "1"]
+
+6... exd5 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/e964a5f5-7f07-11ee-8ae3-eaccfb01000f"]
+[Date "2023.11.09"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnbqk2r/pp1p1p1p/2p3pQ/2bNN3/4P3/8/PPPP1nPP/R1B1KB1R w KQkq - 0 8"]
+[SetUp "1"]
+
+8. Qg7 *
+
+[Event "Winning a pawn"]
+[Site "https://www.chess.com/game/live/1b1454f9-7b07-11f0-bee5-a0369feff220"]
+[Date "2025.08.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rn1qkb1r/p1p3pp/1p3p2/3pp3/3PnBb1/2N1PNP1/PPP2PBP/R2QK2R w KQkq - 0 8"]
+[SetUp "1"]
+
+8. dxe5 Nxc3 9. bxc3 *

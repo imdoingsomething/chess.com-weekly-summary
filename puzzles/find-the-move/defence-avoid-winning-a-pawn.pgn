@@ -1,0 +1,407 @@
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/cd434e03-e2c5-11f0-9cfc-7c4ed201000f"]
+[Date "2025.12.27"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 24, bullet"]
+[Result "*"]
+[FEN "2k1rb2/pp1r3p/8/2p1B1N1/3P3P/2P5/KP2PPP1/3b1B1R b - - 2 24"]
+[SetUp "1"]
+
+24... Rxe5 25. Nxh7 cxd4 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/8cdc9e37-0c33-11f1-9015-a4964e01000f"]
+[Date "2026.02.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/1p3ppp/p1nb1n2/2p5/3PP3/3B1N1P/PP3PP1/R1BQ1RK1 w - - 1 12"]
+[SetUp "1"]
+
+12. e5 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/f05b590d-7b12-11ee-a222-307c3701000f"]
+[Date "2023.11.04"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "5k1r/2p3qp/4b3/rp2N1BQ/p2n1P2/8/P1P2KPP/R7 w - - 0 22"]
+[SetUp "1"]
+
+22. Bh6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/42c82333-d538-11ec-b6c6-78ac4409ff3c"]
+[Date "2022.05.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 25, rapid"]
+[Result "*"]
+[FEN "7r/1N3ppp/1p3k2/3Pp3/4r3/2P2N2/PP3P2/4R1K1 b - - 1 25"]
+[SetUp "1"]
+
+25... Rxe1+ 26. Nxe1 Ke7 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/a95bcc0f-312d-11f0-8e06-64e86301000f"]
+[Date "2025.05.15"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "5r2/1b1k3p/n5p1/3Pb3/8/2P1BN2/PP3KPq/R2Q3R b - - 5 24"]
+[SetUp "1"]
+
+24... Bg3+ 25. Ke2 Qxg2+ *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/b2d1aef1-c6ae-11ef-a3b8-d3148b01000f"]
+[Date "2024.12.30"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 48, rapid"]
+[Result "*"]
+[FEN "8/8/1k2K1p1/5p1p/7P/6P1/8/8 b - - 2 48"]
+[SetUp "1"]
+
+48... g5 49. hxg5 h4 50. g6 h3 51. g7 h2 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/c7da313c-e4ba-11ef-a3f6-4c318301000f"]
+[Date "2025.02.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "r1bqkb2/p2n4/1p3p2/2ppp3/3P1Bn1/1NP1PBP1/PP3P1r/R2QK2R w KQq - 0 14"]
+[SetUp "1"]
+
+14. Rxh2 Nxh2 15. Bxd5 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/ad545ab6-60e4-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.10"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "r7/p1p1n3/1p1pkN1Q/2b5/6P1/3p1B2/PP3q1P/R1BK2NR b - - 2 22"]
+[SetUp "1"]
+
+22... Qc2+ 23. Ke1 Qf2+ 24. Kd1 Qc2+ 25. Ke1 Qf2+ *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/e0caa379-5811-11f0-a413-6cfe544c0428"]
+[Date "2025.07.03"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r3k2r/ppp2ppp/5q2/1P1BP3/3b4/B4PPb/P1Q4P/1N2R2K b kq - 2 18"]
+[SetUp "1"]
+
+18... Qb6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/e7ad4116-f465-11ef-abc9-3d368401000f"]
+[Date "2025.02.26"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, rapid"]
+[Result "*"]
+[FEN "rn3rk1/pp3p1p/3Q2p1/8/4P1q1/2P1b3/PP1N4/2KR3R w - - 1 21"]
+[SetUp "1"]
+
+21. Rxh7 Kxh7 22. Qxf8 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/0473cf32-c48f-11ee-8606-1622bd01000f"]
+[Date "2024.02.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 22, rapid"]
+[Result "*"]
+[FEN "8/p3q2p/2pp2pk/1p4b1/4Pr2/8/PPPQ1P1P/2KR2R1 w - - 2 22"]
+[SetUp "1"]
+
+22. Kb1 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/96a24470-daf3-11f0-a8fe-2da67e01000f"]
+[Date "2025.12.17"]
+[Round "?"]
+[White "White to move"]
+[Black "move 45, rapid"]
+[Result "*"]
+[FEN "8/4r3/3k2K1/5PP1/8/8/8/8 w - - 1 45"]
+[SetUp "1"]
+
+45. Kf6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/eb635c82-6816-11ed-9524-78ac4409ff3c"]
+[Date "2022.11.19"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnbq1rk1/pp3ppp/2p2n2/2bpp3/3PP3/1BN2P2/PPP1N1PP/R1BQK2R b KQ - 0 7"]
+[SetUp "1"]
+
+7... exd4 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/edcbc301-6384-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 15, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/p1p2p2/1p1p2pp/4p3/4P3/1P3P2/P2B2PP/qN1QK1NR w Kkq - 0 15"]
+[SetUp "1"]
+
+15. Qc2 Qd4 16. Qc6+ *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/6ef4214b-e434-11ef-98f3-99ae9a01000f"]
+[Date "2025.02.06"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "rnb1kb1r/pp3ppp/2p1p2B/4N2Q/3q4/8/PPP2PPP/RN2KB1R b KQkq - 0 7"]
+[SetUp "1"]
+
+7... g6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/19de1095-7efb-11f0-bee5-a0369feff220"]
+[Date "2025.08.22"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1b1kb1r/pp3ppp/1q2p3/8/B1pn2n1/3Q1N2/PP1P1P1P/RNB1KR2 b Qkq - 1 11"]
+[SetUp "1"]
+
+11... Nc6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/7d66233b-e34c-11ef-b837-d112da01000f"]
+[Date "2025.02.04"]
+[Round "?"]
+[White "White to move"]
+[Black "move 44, rapid"]
+[Result "*"]
+[FEN "8/8/3n1k2/1P3P1p/3K3P/8/8/8 w - - 1 44"]
+[SetUp "1"]
+
+44. b6 Kxf5 45. Kd5 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/3f348986-5ac5-11f0-9493-59c71301000f"]
+[Date "2025.07.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "r1bq1rk1/ppp3pp/2n1p3/5p2/Q1PPBP2/8/PP3PPP/R3K1NR w KQ - 0 11"]
+[SetUp "1"]
+
+11. Bxc6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/1fb5c065-7340-11ee-8514-9aa31901000f"]
+[Date "2023.10.25"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "8/pp2k1pp/2p5/4p3/1PQ5/2P1q2P/P5PK/8 b - - 0 28"]
+[SetUp "1"]
+
+28... Qf4+ 29. Qxf4 exf4 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/e8d023f4-c1ed-11f0-bb4b-a0369feff220"]
+[Date "2025.11.15"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rn3rk1/ppQ2ppp/4bn2/2b5/1qp1P3/2N2P2/PP4PP/R1B1KBNR w KQ - 1 11"]
+[SetUp "1"]
+
+11. a3 Qb6 12. Qxb6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/057a2b5a-d0a0-11ec-b986-78ac4409ff3c"]
+[Date "2022.05.10"]
+[Round "?"]
+[White "White to move"]
+[Black "move 21, blitz"]
+[Result "*"]
+[FEN "2rqr2k/5Qbp/p5p1/1p2PbN1/1n3B2/8/PP3PPP/R3R1K1 w - - 0 21"]
+[SetUp "1"]
+
+21. Qb3 Qe7 22. Nf7+ *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/4d7d601f-547e-11f0-91b1-f23cba01000f"]
+[Date "2025.06.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 34, blitz"]
+[Result "*"]
+[FEN "8/K4ppp/1r6/8/2n1NkP1/3p1P2/P6P/4R3 w - - 0 34"]
+[SetUp "1"]
+
+34. Nd2 Re6 35. Rxe6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/1d83243c-8267-11ee-98f8-20f45301000f"]
+[Date "2023.11.13"]
+[Round "?"]
+[White "White to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "r1bqkbnr/pppp3p/2n1pp2/4B1p1/3P4/2N5/PPP1PPPP/R2QKBNR w KQkq - 0 5"]
+[SetUp "1"]
+
+5. Bg3 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/267b34d5-5626-11f0-9740-f690a301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "White to move"]
+[Black "move 40, rapid"]
+[Result "*"]
+[FEN "2q3k1/2n3p1/P2Q3p/8/8/8/5PPP/6K1 w - - 1 40"]
+[SetUp "1"]
+
+40. a7 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/55086542-31f4-11f0-a498-7f4a6d01000f"]
+[Date "2025.05.16"]
+[Round "?"]
+[White "White to move"]
+[Black "move 18, rapid"]
+[Result "*"]
+[FEN "r1b2k1r/1p3pp1/2p4p/p2pPp2/6n1/2PB4/PP1N1PPP/2KRR3 w - - 0 18"]
+[SetUp "1"]
+
+18. Re2 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/90d12b7f-3772-11ed-a272-78ac4409ff3c"]
+[Date "2022.09.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 10, rapid"]
+[Result "*"]
+[FEN "rnb2k1r/ppppqppp/3n4/4N3/2B5/2P5/PP2QPPP/RNB2RK1 b - - 5 10"]
+[SetUp "1"]
+
+10... Nxc4 11. Qxc4 Qxe5 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/6994539f-de46-11ef-9741-86e43b01000f"]
+[Date "2025.01.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "4q3/p3P3/6k1/3p3p/3P2PP/8/2K5/4R3 w - - 0 37"]
+[SetUp "1"]
+
+37. gxh5+ *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/e7052c04-b20d-11f0-9d16-2ccca301000f"]
+[Date "2025.10.26"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r4rk1/5ppp/2n5/pN6/1Pp1pPbP/2N1P1P1/1PPB3R/R3K3 b Q - 0 19"]
+[SetUp "1"]
+
+19... axb4 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/8b6fc3f3-9a55-11ef-bdbc-2a671b01000f"]
+[Date "2024.11.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 16, bullet"]
+[Result "*"]
+[FEN "rn3rk1/ppp2ppp/8/3pp3/3P4/4BBqP/P1P3P1/1R1Q1K1R b - - 2 16"]
+[SetUp "1"]
+
+16... e4 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/867aab02-640a-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 24, rapid"]
+[Result "*"]
+[FEN "r1b5/pp1pkNpp/8/1N1p4/8/P3b1P1/1PPq3P/1K2R2R w - - 7 24"]
+[SetUp "1"]
+
+24. Nfd6 g6 25. Rd1 Qg2 26. Rhe1 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/0104840a-6469-11ed-b239-78ac4409ff3c"]
+[Date "2022.11.14"]
+[Round "?"]
+[White "White to move"]
+[Black "move 13, rapid"]
+[Result "*"]
+[FEN "r1b1k1nr/1pp2ppp/2n1p3/pB1pP3/3P1B2/6P1/q1PR1P1P/3QK1NR w Kkq - 0 13"]
+[SetUp "1"]
+
+13. Qc1 a4 14. Rd3 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/2f165490-627a-11f0-9740-f690a301000f"]
+[Date "2025.07.16"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 17, rapid"]
+[Result "*"]
+[FEN "r1b1k2r/pp4pp/2n1pp2/1B1pP3/8/4qN2/P1Q3PP/RN1KR3 b kq - 5 17"]
+[SetUp "1"]
+
+17... Qb6 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/4fd0d3c2-f4ad-11ef-abc9-3d368401000f"]
+[Date "2025.02.27"]
+[Round "?"]
+[White "White to move"]
+[Black "move 34, rapid"]
+[Result "*"]
+[FEN "8/2p3pp/8/p7/P3kP2/8/3r1K1P/3N1R2 w - - 2 34"]
+[SetUp "1"]
+
+34. Kg3 *
+
+[Event "Defence - avoid Winning a pawn"]
+[Site "https://www.chess.com/game/live/b999246d-b087-11f0-908b-a37f0d01000f"]
+[Date "2025.10.24"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 12, rapid"]
+[Result "*"]
+[FEN "rn1q1rk1/pb2bppp/1p2p3/1BppP3/3P1B2/2N2N1P/PPP3P1/R2Q1RK1 b - - 1 12"]
+[SetUp "1"]
+
+12... c4 *

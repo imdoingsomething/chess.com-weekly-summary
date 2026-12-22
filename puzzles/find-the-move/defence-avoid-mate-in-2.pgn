@@ -1,0 +1,35 @@
+[Event "Defence - avoid Mate in 2"]
+[Site "https://www.chess.com/game/live/e71e3cbb-eaa4-11f0-9cfc-7c4ed201000f"]
+[Date "2026.01.06"]
+[Round "?"]
+[White "White to move"]
+[Black "move 7, rapid"]
+[Result "*"]
+[FEN "r2qkbnr/ppp1pppp/8/8/2pnP3/2N2Q2/PP3PPP/R1B1KB1R w KQkq - 0 7"]
+[SetUp "1"]
+
+7. Qd1 *
+
+[Event "Defence - avoid Mate in 2"]
+[Site "https://www.chess.com/game/live/0b874942-6dce-11ee-af41-70686e01000f"]
+[Date "2023.10.18"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "rn5N/1pp1k1pp/2q1p3/p5Q1/2bPP3/3n3P/PP3PP1/RNB1b1K1 b - - 1 19"]
+[SetUp "1"]
+
+19... Kf8 *
+
+[Event "Defence - avoid Mate in 2"]
+[Site "https://www.chess.com/game/live/ae1d03a0-4731-11ed-be4c-78ac4409ff3c"]
+[Date "2022.10.08"]
+[Round "?"]
+[White "White to move"]
+[Black "move 37, rapid"]
+[Result "*"]
+[FEN "3k1r2/p1p1q2p/2B5/8/3P2Q1/2P3P1/PP5P/3Rr1K1 w - - 11 37"]
+[SetUp "1"]
+
+37. Kg2 *

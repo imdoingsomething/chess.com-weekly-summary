@@ -1,0 +1,47 @@
+[Event "Defence - avoid Trapped piece"]
+[Site "https://www.chess.com/game/live/d1e799ef-3a59-11ed-8c89-78ac4409ff3c"]
+[Date "2022.09.22"]
+[Round "?"]
+[White "White to move"]
+[Black "move 19, rapid"]
+[Result "*"]
+[FEN "r6r/1k1qpB1p/p3N1p1/1p6/5B2/2Q5/PPP2bbP/2K3NR w - - 4 19"]
+[SetUp "1"]
+
+19. Nh3 *
+
+[Event "Defence - avoid Trapped piece"]
+[Site "https://www.chess.com/game/live/3d598433-d768-11ec-9e4a-78ac4409ff3c"]
+[Date "2022.05.19"]
+[Round "?"]
+[White "White to move"]
+[Black "move 14, rapid"]
+[Result "*"]
+[FEN "rn2kb1r/p5pp/4b3/1p1nN1P1/2p5/1B6/PPP2P1P/RNBKR3 w kq - 1 14"]
+[SetUp "1"]
+
+14. Nxc4 *
+
+[Event "Defence - avoid Trapped piece"]
+[Site "https://www.chess.com/game/live/3ae8a511-5621-11f0-9493-59c71301000f"]
+[Date "2025.07.01"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 5, rapid"]
+[Result "*"]
+[FEN "rnb1kbnr/pppp1Npp/8/8/2B1p2q/8/PPPP1PPP/RNBQK2R b KQkq - 2 5"]
+[SetUp "1"]
+
+5... d5 6. g3 Qe7 7. Nxh8 dxc4 8. Qh5+ g6 *
+
+[Event "Defence - avoid Trapped piece"]
+[Site "https://www.chess.com/game/live/666d9795-8145-11f0-bee5-a0369feff220"]
+[Date "2025.08.24"]
+[Round "?"]
+[White "White to move"]
+[Black "move 11, rapid"]
+[Result "*"]
+[FEN "rn1qkb1r/5p2/p1pp2pn/1p5p/3PBBb1/2P1P1N1/PP3PPP/RN1Q1K1R w kq - 1 11"]
+[SetUp "1"]
+
+11. f3 *

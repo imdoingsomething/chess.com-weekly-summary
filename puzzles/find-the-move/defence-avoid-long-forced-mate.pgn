@@ -1,0 +1,71 @@
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/d9af70f1-b9e8-11f0-8628-a0369feff220"]
+[Date "2025.11.05"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 34, rapid"]
+[Result "*"]
+[FEN "2k4R/pp3p2/8/4p1P1/1P6/4QK2/q2r4/8 b - - 1 34"]
+[SetUp "1"]
+
+34... Kd7 *
+
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/3fbac46e-e44a-11ec-85a4-78ac4409ff3c"]
+[Date "2022.06.04"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 27, rapid"]
+[Result "*"]
+[FEN "8/5Q2/4r1pp/P4b1k/P4p1P/2PB4/3P1nPK/RNB3NR b - - 3 27"]
+[SetUp "1"]
+
+27... Ng4+ 28. Kh3 Nf2+ 29. Kh2 Ng4+ 30. Kh3 Nf2+ *
+
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/7744d30a-4025-11ed-99dd-78ac4409ff3c"]
+[Date "2022.09.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 45, rapid"]
+[Result "*"]
+[FEN "k4r2/pr5p/NpQ2p2/6pK/8/2P5/7P/6q1 w - - 5 45"]
+[SetUp "1"]
+
+45. Nc7+ Kb8 46. Na6+ Ka8 47. Nc7+ Kb8 48. Na6+ *
+
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/7744d30a-4025-11ed-99dd-78ac4409ff3c"]
+[Date "2022.09.29"]
+[Round "?"]
+[White "White to move"]
+[Black "move 47, rapid"]
+[Result "*"]
+[FEN "k4r2/pr5p/NpQ4K/5pp1/2P5/8/7P/3q4 w - - 0 47"]
+[SetUp "1"]
+
+47. Nc7+ Kb8 48. Na6+ Ka8 49. Nc7+ Kb8 50. Na6+ *
+
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/65e580cd-05ee-11f0-8f43-3b41fa01000f"]
+[Date "2025.03.21"]
+[Round "?"]
+[White "White to move"]
+[Black "move 28, rapid"]
+[Result "*"]
+[FEN "6nr/p1P1kppp/b1Q1p3/8/3P1K2/3N4/1r3PPP/q4n1R w - - 0 28"]
+[SetUp "1"]
+
+28. Qc5+ Kd7 29. c8=Q+ Bxc8 30. Ne5+ *
+
+[Event "Defence - avoid Long forced mate"]
+[Site "https://www.chess.com/game/live/a8c83c47-4d81-11f0-9267-58655e01000f"]
+[Date "2025.06.20"]
+[Round "?"]
+[White "Black to move"]
+[Black "move 23, rapid"]
+[Result "*"]
+[FEN "7Q/p1pk1ppp/B7/8/5b2/3P4/PPP5/R1BKRq2 b - - 7 23"]
+[SetUp "1"]
+
+23... Qf3+ *
