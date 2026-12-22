@@ -7,5 +7,6 @@
 [Result "*"]
 [FEN "6k1/2p3p1/3p3p/p2Pp3/3n2QB/3q2P1/PP5P/K2R4 b - - 1 26"]
 [SetUp "1"]
+[Orientation "black"]
 
 26... Nc2+ 27. Kb1 Na3+ 28. Ka1 Qb1+ 29. Rxb1 Nc2# *

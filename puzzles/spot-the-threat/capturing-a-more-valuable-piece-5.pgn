@@ -7,5 +7,6 @@
 [Result "*"]
 [FEN "r1b1kb1N/2ppq1pp/p1n2n2/1p2p3/2B1P3/3P4/PPP2PPP/RNBQK2R b KQq - 0 7"]
 [SetUp "1"]
+[Orientation "black"]
 
 7... bxc4 *

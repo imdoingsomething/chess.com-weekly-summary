@@ -7,6 +7,7 @@
 [Result "*"]
 [FEN "1Q6/p1p1k1pp/8/6P1/2n1P3/4K3/r6b/5R2 w - - 1 36"]
 [SetUp "1"]
+[Orientation "white"]
 
 36. Kd3 Ne5+ 37. Kc3 *
 
@@ -19,6 +20,7 @@
 [Result "*"]
 [FEN "1r2k1nr/pp3ppp/q7/bR6/8/P1P1PPP1/bP5P/2KQ1BNR b - - 2 19"]
 [SetUp "1"]
+[Orientation "black"]
 
 19... Bxc3 *
 
@@ -31,5 +33,6 @@
 [Result "*"]
 [FEN "2r1k3/p5R1/2N2n1r/1p3p2/2p5/4P3/1qPKQP1P/3R4 w - - 2 25"]
 [SetUp "1"]
+[Orientation "white"]
 
 25. Nd4 *

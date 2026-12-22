@@ -264,7 +264,8 @@ def puzzle(fen, solution, theme, m, comment):
     g = m["game"]
     game.headers.update({"Event": theme, "Site": g["id"], "Date": g["date"].replace("-", "."),
                          "White": "White to move" if board.turn else "Black to move",
-                         "Black": f"move {m['move_no']}, {g['tc']}", "Result": "*"})
+                         "Black": f"move {m['move_no']}, {g['tc']}", "Result": "*",
+                         "Orientation": "white" if board.turn else "black"})
     game.comment = comment
     node = game
     for uci in solution:
@@ -354,6 +355,7 @@ def build_repeats(moves, recent_from, min_times=3):
             m = v[-1]
             note = f"You have played {m['san']} here {len(v)} times."
             line = m["best_line"]["pv"][:3]
+            line = line[:len(line) - 1 + len(line) % 2]    # end on your own move
             chapters.append(puzzle(m["fen"], line, "Repeated mistake", m, note))
     (ROOT / "puzzles" / "repeated-mistakes.pgn").write_text("\n\n".join(chapters[:CHAPTERS]) + "\n")
     return len(chapters)

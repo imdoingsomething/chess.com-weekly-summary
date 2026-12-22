@@ -7,6 +7,7 @@
 [Result "*"]
 [FEN "rnb1kb1r/p6p/1q3p1n/1Npp2p1/3P4/1B1QPN2/PP3PPP/R1B1K2R b KQkq - 2 12"]
 [SetUp "1"]
+[Orientation "black"]
 
 12... c4 *
 
@@ -19,6 +20,7 @@
 [Result "*"]
 [FEN "r4rk1/pR3ppp/2p5/2Np4/3P1q1b/3P4/4QPPP/4R1K1 w - - 0 22"]
 [SetUp "1"]
+[Orientation "white"]
 
 22. g3 *
 
@@ -31,6 +33,7 @@
 [Result "*"]
 [FEN "2kr2nr/ppp2ppp/3bbq2/3p4/1n1PP3/N1Q1BPP1/PP5P/R3KBNR w KQ - 3 11"]
 [SetUp "1"]
+[Orientation "white"]
 
 11. e5 *
 
@@ -43,6 +46,7 @@
 [Result "*"]
 [FEN "r1bqk2r/pp1nbppp/2p1pn2/3p4/3PP3/1NPB1N2/PP3PPP/R1BQK2R b KQkq - 6 7"]
 [SetUp "1"]
+[Orientation "black"]
 
 7... dxe4 8. Bc2 exf3 *
 
@@ -55,6 +59,7 @@
 [Result "*"]
 [FEN "rn1q1rk1/pp3ppp/2pb1n2/3pp1Nb/5P2/1P2P1Q1/PBPP2PP/RN2KB1R w KQ - 1 9"]
 [SetUp "1"]
+[Orientation "white"]
 
 9. fxe5 *
 
@@ -67,6 +72,7 @@
 [Result "*"]
 [FEN "r1b1k2r/pp1nbppp/1qp1pn2/3p4/3PPB2/1NPB1N2/PP3PPP/R2QK2R b KQkq - 8 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... dxe4 *
 
@@ -79,6 +85,7 @@
 [Result "*"]
 [FEN "r1bqk2r/pppp1ppp/2nb1n2/4p3/3PP3/2NBBQ2/PPP2PPP/R3K1NR b KQkq - 1 6"]
 [SetUp "1"]
+[Orientation "black"]
 
 6... exd4 *
 
@@ -91,6 +98,7 @@
 [Result "*"]
 [FEN "rn1qk2r/pp3ppp/2pb1n2/4pb2/3P1B2/2PB1P2/PP2N2P/RN1QK2R w KQkq - 0 12"]
 [SetUp "1"]
+[Orientation "white"]
 
 12. dxe5 Bxe5 13. Bxf5 *
 
@@ -103,6 +111,7 @@
 [Result "*"]
 [FEN "rn1q1k1r/pp2ppbp/2p2np1/3p4/3PPBb1/2PB1N2/PP3PPP/RN1Q1RK1 b - - 0 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... dxe4 9. Bxe4 Nxe4 *
 
@@ -115,6 +124,7 @@
 [Result "*"]
 [FEN "r1b1k1nr/pp3ppp/2P5/1Qb1q3/8/3p4/PP1PBPPP/RNB1K2R w KQkq - 0 11"]
 [SetUp "1"]
+[Orientation "white"]
 
 11. cxb7+ *
 
@@ -127,6 +137,7 @@
 [Result "*"]
 [FEN "r1bqkbnr/pppp2pp/2n5/4p3/2B1N3/5P2/PPPP2PP/R1BQK1NR b KQkq - 0 5"]
 [SetUp "1"]
+[Orientation "black"]
 
 5... d5 6. Bb5 dxe4 *
 
@@ -139,6 +150,7 @@
 [Result "*"]
 [FEN "r1bq1rk1/ppp2ppp/2nbpn2/1N1p4/3PP3/3B1N2/PPP2PPP/R1BQ1RK1 b - - 0 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... dxe4 9. Bxe4 Nxe4 *
 
@@ -151,6 +163,7 @@
 [Result "*"]
 [FEN "r2q1rk1/ppp2ppp/2n1pn2/3p1b2/1b1PPB2/2NB1N2/PPP2PPP/R2Q1RK1 b - - 0 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... dxe4 *
 
@@ -163,6 +176,7 @@
 [Result "*"]
 [FEN "r2qkbnr/pp3ppp/2n1b3/2ppp3/2B1P3/1PN2N2/P1PP1PPP/R1BQ1RK1 w kq - 0 7"]
 [SetUp "1"]
+[Orientation "white"]
 
 7. exd5 *
 
@@ -175,6 +189,7 @@
 [Result "*"]
 [FEN "r1bqkbnr/ppp3pp/2n2p2/3pp3/3P4/2NQPN2/PPP2PPP/R1B1KB1R b KQkq - 1 5"]
 [SetUp "1"]
+[Orientation "black"]
 
 5... e4 *
 
@@ -187,6 +202,7 @@
 [Result "*"]
 [FEN "r1bqkb1r/ppppnppp/2n5/8/2B1Q3/4P3/PPP2PPP/RNB1K1NR b KQkq - 4 5"]
 [SetUp "1"]
+[Orientation "black"]
 
 5... d5 6. Bxd5 Qxd5 7. Qxd5 Nxd5 *
 
@@ -199,6 +215,7 @@
 [Result "*"]
 [FEN "r1bq1rk1/pppp1ppp/2nb1n2/4p3/3PP3/2NBB1Q1/PPP2PPP/R3K1NR b KQ - 3 7"]
 [SetUp "1"]
+[Orientation "black"]
 
 7... exd4 *
 
@@ -211,6 +228,7 @@
 [Result "*"]
 [FEN "r1bqk2r/ppp2ppp/2nbpn2/3p4/3PP3/2P2N2/PP1N1PPP/R1BQKB1R w KQkq - 1 7"]
 [SetUp "1"]
+[Orientation "white"]
 
 7. e5 *
 
@@ -223,6 +241,7 @@
 [Result "*"]
 [FEN "r2qk1nr/ppp2pbp/2npb1p1/4p3/2BP4/1PP1PN2/P4PPP/RNBQK2R w KQkq - 1 7"]
 [SetUp "1"]
+[Orientation "white"]
 
 7. d5 Bc8 8. dxc6 *
 
@@ -235,6 +254,7 @@
 [Result "*"]
 [FEN "rnb1kb1r/pppp1ppp/8/8/4q1n1/2Q5/PPPPNPPP/RNB1KB1R w KQkq - 2 6"]
 [SetUp "1"]
+[Orientation "white"]
 
 6. f3 *
 
@@ -247,6 +267,7 @@
 [Result "*"]
 [FEN "rnbqk2r/ppp2ppp/3bpn2/3p4/3PP3/2N2P2/PPP3PP/R1BQKBNR w KQkq - 1 5"]
 [SetUp "1"]
+[Orientation "white"]
 
 5. e5 *
 
@@ -259,6 +280,7 @@
 [Result "*"]
 [FEN "rnbqk2r/ppp2ppp/3bpn2/3p4/4P3/3PBN2/PPP2PPP/RN1QKB1R w KQkq - 4 5"]
 [SetUp "1"]
+[Orientation "white"]
 
 5. e5 Ng4 6. exd6 *
 
@@ -271,6 +293,7 @@
 [Result "*"]
 [FEN "r2qkbnr/ppp2ppp/2npb3/4p3/3P2P1/4PP2/PPP4P/RNBQKBNR w KQkq - 1 5"]
 [SetUp "1"]
+[Orientation "white"]
 
 5. d5 Qh4+ 6. Ke2 Bxd5 7. Qxd5 *
 
@@ -283,6 +306,7 @@
 [Result "*"]
 [FEN "rnbqk2r/pppp1ppp/3b1n2/4p3/2BPP3/5N2/PPPB1PPP/RN1QK2R w KQkq - 3 6"]
 [SetUp "1"]
+[Orientation "white"]
 
 6. dxe5 Bxe5 7. Nxe5 *
 
@@ -295,6 +319,7 @@
 [Result "*"]
 [FEN "r2qkb1r/pbp1pp2/1pnp1n1p/6p1/3PP3/2N1BNPB/PPP2P1P/R2QK2R b KQkq - 1 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... g4 *
 
@@ -307,6 +332,7 @@
 [Result "*"]
 [FEN "rnbqk2r/pp3ppp/2pbpn2/8/2BPP3/P1N2N2/1P3PPP/R1BQ1RK1 w kq - 1 10"]
 [SetUp "1"]
+[Orientation "white"]
 
 10. e5 *
 
@@ -319,6 +345,7 @@
 [Result "*"]
 [FEN "r1bqkb1r/ppp2ppp/2n2n2/3pp3/3P4/2NBPN2/PPP2PPP/R1BQK2R b KQkq - 1 5"]
 [SetUp "1"]
+[Orientation "black"]
 
 5... e4 *
 
@@ -331,6 +358,7 @@
 [Result "*"]
 [FEN "rnbqk2r/pp3ppp/2pbpn2/3p4/4P3/1B1P1N2/PPP2PPP/RNBQK2R w KQkq - 3 6"]
 [SetUp "1"]
+[Orientation "white"]
 
 6. e5 *
 
@@ -343,6 +371,7 @@
 [Result "*"]
 [FEN "r1bqkb1r/pp1npppp/3p1n2/8/3NPB2/3B4/PPP2PPP/RN1QK2R b KQkq - 0 7"]
 [SetUp "1"]
+[Orientation "black"]
 
 7... e5 8. Be3 exd4 *
 
@@ -355,5 +384,6 @@
 [Result "*"]
 [FEN "r2qkbnr/ppp2ppp/2n1b3/3pp3/2PP4/2N1P3/PP3PPP/R1BQKBNR w KQkq - 2 5"]
 [SetUp "1"]
+[Orientation "white"]
 
 5. cxd5 *

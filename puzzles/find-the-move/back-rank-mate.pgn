@@ -7,6 +7,7 @@
 [Result "*"]
 [FEN "rn2k2r/p1p1pp1p/2q5/8/3bb1Q1/2p5/PPP2PPP/R3KB1R w KQkq - 0 14"]
 [SetUp "1"]
+[Orientation "white"]
 
 14. Qc8# *
 
@@ -19,6 +20,7 @@
 [Result "*"]
 [FEN "4N3/Qpbk1p2/2p1p1p1/2n1q1B1/8/1B6/PPP2PPP/RN2R1K1 b - - 4 21"]
 [SetUp "1"]
+[Orientation "black"]
 
 21... Qxe1# *
 
@@ -31,6 +33,7 @@
 [Result "*"]
 [FEN "2kr3r/pp2P1pp/2p2p2/8/4Q3/1P6/PB1qNPPP/R4K1R b - - 1 18"]
 [SetUp "1"]
+[Orientation "black"]
 
 18... Qd1+ 19. Rxd1 Rxd1# *
 
@@ -43,6 +46,7 @@
 [Result "*"]
 [FEN "2r2k2/pp4pp/4Qp2/3pp3/3b4/1P6/P1rP1PPP/1RR3K1 b - - 3 24"]
 [SetUp "1"]
+[Orientation "black"]
 
 24... Rxc1+ 25. Rxc1 Rxc1# *
 
@@ -55,6 +59,7 @@
 [Result "*"]
 [FEN "r1bk2nr/ppppbQ1p/6p1/6B1/2B5/7N/P4PPP/qN2K2R w K - 3 13"]
 [SetUp "1"]
+[Orientation "white"]
 
 13. Qf8# *
 
@@ -67,6 +72,7 @@
 [Result "*"]
 [FEN "3r1k1r/p1p2ppp/1pP2n2/5N2/8/8/PPP2bPP/2KRR3 w - - 0 19"]
 [SetUp "1"]
+[Orientation "white"]
 
 19. Rxd8+ Ne8 20. Rexe8# *
 
@@ -79,6 +85,7 @@
 [Result "*"]
 [FEN "r4r1k/2B2p1p/p1N2q2/3Pp3/6Q1/8/PPP5/RK6 b - - 3 26"]
 [SetUp "1"]
+[Orientation "black"]
 
 26... Qf1+ 27. Qd1 Qxd1# *
 
@@ -91,6 +98,7 @@
 [Result "*"]
 [FEN "3rk3/p3nppp/N7/8/3Q4/2N1K3/1r3P1P/7b w - - 7 27"]
 [SetUp "1"]
+[Orientation "white"]
 
 27. Nc7+ Kf8 28. Qxd8# *
 
@@ -103,6 +111,7 @@
 [Result "*"]
 [FEN "3r3k/p1p1nrpp/bp2Bp2/8/q1P2B2/2PQ2P1/P4P1P/3RK2R w K - 0 19"]
 [SetUp "1"]
+[Orientation "white"]
 
 19. Qxd8+ Ng8 20. Bxf7 Qxd1+ 21. Kxd1 Bb5 22. Qxg8# *
 
@@ -115,6 +124,7 @@
 [Result "*"]
 [FEN "rnbk2nr/pppp1Qpp/7q/8/2BbP3/8/PPPN1PPP/R1B1K2R w KQ - 1 9"]
 [SetUp "1"]
+[Orientation "white"]
 
 9. Qf8# *
 
@@ -127,6 +137,7 @@
 [Result "*"]
 [FEN "2R5/5k2/1p4pp/P4p2/3P4/n4P2/4rNPP/6K1 b - - 0 30"]
 [SetUp "1"]
+[Orientation "black"]
 
 30... Re1# *
 
@@ -139,6 +150,7 @@
 [Result "*"]
 [FEN "8/8/6Rp/p2k1p2/3P4/n4P2/4rNPP/6K1 b - - 0 33"]
 [SetUp "1"]
+[Orientation "black"]
 
 33... Re1# *
 
@@ -151,6 +163,7 @@
 [Result "*"]
 [FEN "7k/p1p1nBpp/bp3p2/8/2P2B2/2PR2P1/q4P1P/4K2R w K - 0 21"]
 [SetUp "1"]
+[Orientation "white"]
 
 21. Rd8+ Ng8 22. Rxg8# *
 
@@ -163,6 +176,7 @@
 [Result "*"]
 [FEN "Qnk2b1r/1pprqppp/4p3/Np1pBb2/3Pn3/2P1PN2/PP3PPP/R3K2R w KQ - 6 13"]
 [SetUp "1"]
+[Orientation "white"]
 
 13. Qxb7+ Kd8 14. Qxb8# *
 
@@ -175,6 +189,7 @@
 [Result "*"]
 [FEN "rnbk1bnr/pppp1Qpp/2q5/8/2BpP3/8/PPP2PPP/RNB1K1NR w KQ - 1 6"]
 [SetUp "1"]
+[Orientation "white"]
 
 6. Qxf8# *
 
@@ -187,5 +202,6 @@
 [Result "*"]
 [FEN "6k1/pp2Rp1p/2p1b2K/2r5/5Pp1/2N3P1/PPP4P/8 w - - 1 28"]
 [SetUp "1"]
+[Orientation "white"]
 
 28. Re8# *

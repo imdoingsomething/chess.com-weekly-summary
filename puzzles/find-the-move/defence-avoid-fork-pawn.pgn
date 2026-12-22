@@ -7,6 +7,7 @@
 [Result "*"]
 [FEN "rn1qk2r/pp3ppp/2pb1n2/3pp1Nb/5P2/1P2P1Q1/PBPP2PP/RN2KB1R b KQkq - 0 8"]
 [SetUp "1"]
+[Orientation "black"]
 
 8... exf4 *
 
@@ -19,5 +20,6 @@
 [Result "*"]
 [FEN "r1b1k1nr/pp3ppp/2P5/1Qb1q3/3p4/8/PP1PBPPP/RNB1K2R b KQkq - 1 10"]
 [SetUp "1"]
+[Orientation "black"]
 
 10... b6 *

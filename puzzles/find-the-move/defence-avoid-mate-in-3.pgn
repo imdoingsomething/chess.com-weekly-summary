@@ -7,5 +7,6 @@
 [Result "*"]
 [FEN "8/6p1/BQ5p/3k1p2/1p1PqP2/5K2/PP4PP/7R w - - 0 34"]
 [SetUp "1"]
+[Orientation "white"]
 
 34. Kf2 *

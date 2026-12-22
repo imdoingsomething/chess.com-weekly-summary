@@ -7,6 +7,7 @@
 [Result "*"]
 [FEN "8/8/8/8/1k6/8/p1QK3P/8 b - - 1 51"]
 [SetUp "1"]
+[Orientation "black"]
 
 51... a1=Q *
 
@@ -19,6 +20,7 @@
 [Result "*"]
 [FEN "Q7/8/2p2p2/5k2/8/5P1p/1p5K/8 b - - 0 44"]
 [SetUp "1"]
+[Orientation "black"]
 
 44... b1=Q *
 
@@ -31,6 +33,7 @@
 [Result "*"]
 [FEN "3r4/7p/1P1B4/K7/7P/2kn4/P5P1/8 w - - 3 45"]
 [SetUp "1"]
+[Orientation "white"]
 
 45. b7 *
 
@@ -43,6 +46,7 @@
 [Result "*"]
 [FEN "5r2/2B4p/1P6/K7/7P/2kn4/P5P1/8 w - - 1 44"]
 [SetUp "1"]
+[Orientation "white"]
 
 44. b7 *
 
@@ -55,5 +59,6 @@
 [Result "*"]
 [FEN "8/4rPK1/4k1P1/8/8/8/8/8 w - - 1 49"]
 [SetUp "1"]
+[Orientation "white"]
 
 49. Kg8 *
