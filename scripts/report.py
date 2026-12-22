@@ -24,7 +24,10 @@ def read_cache(name, key):
     path = CACHE_DIR / name
     if path.exists():
         for line in path.open():
-            row = json.loads(line)
+            try:
+                row = json.loads(line)
+            except json.JSONDecodeError:   # half-written line from an interrupted run
+                continue
             out[row[key]] = row
     return out
 
